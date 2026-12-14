@@ -459,8 +459,8 @@ export default [
     "kind": "game",
     "year": "2025",
     "status": [
-      "In development",
-      "pink"
+      "Playable in browser",
+      "green"
     ],
     "role": "Solo Developer",
     "stack": [
@@ -511,7 +511,7 @@ export default [
         "url": "https://criticalslash.com/game/downbound"
       }
     ],
-    "cover": "assets/media/new/downbound/cover.thumb.webp",
+    "cover": "assets/media/new/downbound/cover-1152.thumb.webp",
     "heroCover": true,
     "media": [
       {
