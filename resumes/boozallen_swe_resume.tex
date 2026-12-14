@@ -1,0 +1,206 @@
+%-------------------------
+% Resume in Latex --- Booz Allen Hamilton, Software Engineer / Full-Stack (R0243074)
+% Distinct from boozallen_resume.tex (R0242967, Unity Developer)
+%          and boozallen_senior_resume.tex (R0239134, Senior Unity 3D Engineer)
+% Author : Jake Gutierrez / Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Full-Stack Software Engineer $|$ End-to-End Product Development $|$ JavaScript, TypeScript, Python, C\#} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Full-stack software engineer with 7+ years designing and shipping production-ready systems end to end --- from architecture to cloud deployment (Google Cloud Run, Docker). My work ranges from custom C++ engine architecture (presented at Nvidia GTC 2021) to leading the engineering team on Heaven Crawler (winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 and showcased at Gamescom). I build across front-end (React, TypeScript) and back-end (Python, FastAPI, Node.js), writing clean, maintainable logic and collaborating seamlessly in Agile teams.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer --- AI, Full-Stack \& Medical Systems}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Worked directly with clients in the biomedical and health space to understand their requirements and build production software end to end: multi-agent AI research platforms (Biogame AI, Doppelbio) with real-time 3D interfaces, Python/FastAPI backends, and live integrations to eight external databases; a knowledge-graph literature platform (Minicule); an enterprise AI agent system (Exact Agent); and a marketing portal with scroll-driven 3D molecular animations (Bowhead Health). Each solution built from requirements through deployment.}
+        \resumeItem{On the client platform side: built and shipped a Unity AI companion app on iOS and Android with real-time 3D avatars and AI dialogue, a separate Apple Vision Pro build, and a TikTok Live integration via real-time client-server communication.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Led the engineering team as Tech Lead and Main Programmer for \textit{Heaven Crawler} (roguelite) and \textit{Mecha K.O.} (action boxing); architected core gameplay systems, enemy behavior tree AI, game rules/state machines, complex UI, and custom editor tools.}
+        \resumeItem{Provided technical mentorship and guidance to team developers, ran code reviews, established clean coding standards, and optimized performance/memory across PC and mobile targets (using Unity Profiler and Frame Debugger).}
+        \resumeItem{Co-directed creative vision; managed release builds and resolved workflow roadblocks. Winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 (Heaven Crawler) and showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and spent 6 years solo-developing \textit{Heaven Crawler} in Unity, architecting every core system from scratch; later partnered with Carbon Machina Studio to continue development of the game, transitioning to lead the expanded engineering team as Tech Lead and Co-Director.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught software engineering fundamentals, rapid prototyping, and clean architecture to advanced students --- years of translating complex technical requirements into clear, actionable work. Technical speaker at Jalisco Talent Land 2023.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Vivarium Engine} $|$ \emph{C++, OpenGL, DirectX, Nvidia Omniverse API, PhysX} $|$ Solo Developer}{2020 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Custom C++ 3D engine with deferred PBR rendering, PhysX simulation, VR support, NavMesh baking, and a live multi-client Nvidia Omniverse connector --- multiple users editing and viewing a shared 3D scene in real time with synchronized physics. Invited to present at Nvidia GTC 2021 and featured on the Nvidia developer blog. Demonstrates deep, system-level software engineering from scratch.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Behavior Trees, Procedural Gen, URP} $|$ Lead Programmer \& Co-Director}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Award-winning action roguelite (Grand Prize, Supernova Devs Challenge 2025; Gamescom). A deeply systems-driven project built over 7 years: enemy AI (Behavior Trees), multi-phase boss state machines, procedural dungeon generation, modular gear systems, and cross-platform optimization. Managed and maintained a large, evolving codebase across a full team.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Biogame AI} $|$ \emph{React, TypeScript, Three.js, Python, FastAPI, LangGraph, Neo4j, ChromaDB, Docker, GCP} $|$ Sole Architect}{2024 -- 2025}
+          \resumeItemListStart
+            \resumeItem{Full SaaS platform for biomedical researchers: React/TypeScript front end, Python/FastAPI back end, multi-agent AI orchestration, live integrations to eight external databases, Neo4j knowledge graph, ChromaDB vector search, Stripe billing, Firebase auth, and Docker-containerized deployment on Google Cloud Run. Complete front-to-back, vision-to-production. Live at biogame.ai.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Docs Slayer} $|$ \emph{React 19, TypeScript, TanStack Start, Hono, Cloudflare Workers, Gemini AI, Firebase} $|$ Solo Founder \& Engineer}{2025}
+          \resumeItemListStart
+            \resumeItem{AI documentation engine for software teams: connects to a GitHub repository, scans source code with Gemini AI, and generates living docs with a human-controlled diff approval workflow. Edge-rendered SSR on Cloudflare Workers and Vercel. Designed and built entirely solo. Live in closed beta.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Propermax} $|$ \emph{React, Three.js, Mapbox SDK, Node.js, AI Agent} $|$ Lead Fullstack Developer}{2024}
+          \resumeItemListStart
+            \resumeItem{Full-stack real estate web application for European markets: 3D Mapbox map views, satellite overlays, geospatial routing, an AI Chat Agent that lets users control the app via natural language, and an Automated Valuation Model. Front-to-back solution, live in production at propermax.com.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{Other:} Doppelbio \textit{(multi-agent AI, WebSockets, Neo4j)}, Minicule \textit{(live --- PubMed/OpenAlex/USPTO connectors)}, Exact Agent \textit{(live --- enterprise AI agents)}, Bowhead Health \textit{(live --- scroll-driven 3D web portal)}, SOLBAG \textit{(location-based WebXR)}}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript, TypeScript, Python, C\#, C++, HTML5, CSS3, GLSL} \\
+     \textbf{Front-End}{: React, Three.js, TanStack Start, Tiptap, GSAP, Tailwind CSS} \\
+     \textbf{Back-End \& Cloud}{: FastAPI, Node.js, Hono, Docker, Google Cloud Run (GCP), Firebase, Cloudflare Workers, Vercel} \\
+     \textbf{Data \& AI}{: LangGraph, Claude API, Gemini AI, Neo4j, ChromaDB, RAG Pipelines, Multi-Agent Systems} \\
+     \textbf{Specialties}{: End-to-End Full-Stack Development, Client Requirements \& Problem Solving, Cloud Deployment, Clean Architecture \& Design Patterns, API \& External Service Integration, Agile/Scrum, Git} \\
+    }}
+ \end{itemize}
+
+\end{document}

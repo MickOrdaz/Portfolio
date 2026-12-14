@@ -1,0 +1,195 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Senior Software Engineer $|$ AR/VR, AI \& Full-Stack $|$ Technical Leadership} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Senior software engineer working at the intersection of AR/VR, AI, and full-stack dev with 7+ years of experience --- including leading the engineering team on Heaven Crawler (winner of the unanimous Grand Prize at Supernova Devs Challenge 2025; Gamescom) and presenting custom VR engine architecture at Nvidia GTC 2021. I've built spatial computing experiences (Apple Vision Pro, WebXR/WebGL), production AI systems (multi-agent LLM platforms), and full-stack products (React, Python, FastAPI, Node.js). I lead by building alongside the team, advocating for clean, well-tested code.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Senior Engineer --- AR/VR, AI \& Full-Stack}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built across all three areas this role spans: a shipped Apple Vision Pro (VR/XR) experience, production AI systems (multi-agent LLM platforms in Python with LangGraph and the Claude API, plus AI-driven automation), and full-stack web products (React, Python/FastAPI, Node.js, Firebase).}
+        \resumeItem{Delivered in a remote, culturally diverse team, integrating on-device clients with backend services and shipping to real users.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Led and mentored an engineering team --- architecture, code reviews, and best practices in coding, testing, and deployment --- while building complex applications in Unity and C\#. Grand Prize, Supernova Devs Challenge 2025; showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and delivered products end to end --- aligning technical decisions with real goals and owning everything from architecture to release.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught and mentored developers --- I genuinely enjoy inspiring and growing engineers, and communicating technical ideas clearly.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{SOLBAG} $|$ \emph{WebAR (Niantic 8th Wall), WebXR, WebGL, React} $|$ Lead Programmer}{2023}
+          \resumeItemListStart
+            \resumeItem{A browser-based augmented-reality experience --- real-world GPS + AR rendered in the mobile web (WebXR/WebGL), with a React front end and wallet/backend integration. Real, shipped AR work.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Biogame AI \& Doppelbio} $|$ \emph{Python, FastAPI, LangGraph, Claude API, React} $|$ Sole Architect}{2024 -- 2025}
+          \resumeItemListStart
+            \resumeItem{Production AI/ML platforms: multi-agent systems in Python that orchestrate specialized agents, integrate live data sources, and automate research workflows --- full-stack, from React front ends to Python backends and deployment.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mental Chat AI} $|$ \emph{Unity, C\#, visionOS (Apple Vision Pro), iOS, Android} $|$ Lead Programmer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Shipped a VR/spatial build on Apple Vision Pro alongside mobile --- interactive 3D avatars with real-time animation, AI conversation, and a live client-server backend.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Propermax} $|$ \emph{React, Three.js, Mapbox, AI Agent} $|$ Lead Fullstack Developer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{A full-stack web app with interactive 3D maps and an AI agent controller --- React front end, 3D/WebGL visualization, and AI-driven features. Live at propermax.com.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{More:} Heaven Crawler \textit{(award-winning Unity game)}, Vivarium Engine \textit{(custom C++ 3D engine, VR)}, Docs Slayer \& Exact Agent \textit{(AI tools/agents)}, Minicule \textit{(live)}}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, C\#, JavaScript, TypeScript, HTML5, CSS3, C++} \\
+     \textbf{AR/VR}{: WebXR, Niantic 8th Wall (WebAR), Apple Vision Pro / visionOS, Unity XR, WebGL / Three.js} \\
+     \textbf{AI/ML}{: Multi-Agent LLM Systems (LangGraph, Claude API, Gemini), Python AI Pipelines \& Automation, RAG, Knowledge Graphs} \\
+     \textbf{Full-Stack \& Tools}{: React, Node.js, FastAPI, Firebase, Neo4j, Docker, Git / GitHub; Leadership, Mentoring \& Best Practices} \\
+    }}
+ \end{itemize}
+
+\end{document}

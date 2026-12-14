@@ -1,0 +1,156 @@
+%-------------------------------------------------------------
+% Mick Ordaz - Game Development Engineer CV (December 2026)
+% Written for a human reader (recruiter asked for it), not for ATS.
+% Compile in Overleaf with pdfLaTeX.
+%-------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[margin=0.62in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome5}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{accent}{HTML}{D1005A}
+\definecolor{soft}{HTML}{55595E}
+
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\urlstyle{same}
+
+% Section titles: small caps, thin rule
+\titleformat{\section}{\large\scshape\color{accent}}{}{0em}{}[\vspace{-6pt}\color{black!25}\rule{\textwidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\setlist[itemize]{leftmargin=1.1em, itemsep=1.5pt, topsep=2pt, parsep=0pt, label={\color{soft}\textbullet}}
+
+% \job{Role}{Dates}{Company}{Place}
+\newcommand{\job}[4]{%
+  \begin{tabularx}{\textwidth}{X r}
+    \textbf{#1} & {\small #2} \\
+    {\color{soft}#3} & {\small\color{soft}#4} \\
+  \end{tabularx}\vspace{1pt}}
+
+% \game{Title}{what it is / stack}{status}
+\newcommand{\game}[3]{\vspace{3pt}%
+  \begin{tabularx}{\textwidth}{X r}
+    \textbf{#1}\ \ {\small\color{soft}#2} & {\small\itshape #3} \\
+  \end{tabularx}}
+
+\newcommand{\proj}[2]{\item \textbf{#1}\ \ #2}
+
+\begin{document}
+
+%---------------- HEADER ----------------
+\begin{center}
+{\Huge\textbf{Mick Ordaz}}\par\vspace{3pt}
+{\large Game Development Engineer \& Designer \textperiodcentered\ Software Engineer}\ \ {\color{soft}Juan Miguel Cerda Ordaz}\par\vspace{5pt}
+{\small
+\mbox{\faEnvelope\ \href{mailto:mickordaz@gmail.com}{mickordaz@gmail.com}} \quad
+\mbox{\faPhone\ +52 452 179 5154} \quad
+\mbox{\faGlobe\ \href{https://mickordaz.github.io/Portfolio/}{mickordaz.github.io/Portfolio}} \quad
+\mbox{\faGamepad\ \href{https://criticalslash.com}{criticalslash.com}}\par\vspace{1pt}
+\mbox{\faLinkedin\ \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{linkedin.com/in/juan-miguel-cerda-ordaz}}\par
+\vspace{2pt}{\color{soft}Mexico \textperiodcentered\ Remote since 2022 \textperiodcentered\ English (advanced), Spanish (native)}}
+\end{center}
+
+\vspace{2pt}
+%---------------- OPENING ----------------
+I make games, and I've been doing it for seven years. \textbf{Heaven Crawler}, the action roguelite I started alone and now lead programming on, won the \textbf{Grand Prize at the Supernova Devs Challenge 2025}, Mexico's national game competition, chosen over the roughly 300 games submitted from across the country. Before that, the C\texttt{++} engine I built for my final university project got me invited to \textbf{NVIDIA GTC 2021} as a featured developer.
+
+\vspace{4pt}
+This year I released two games of my own on Android and the web, with ads and monetization, and built an online multiplayer game with physics skateboarding, fishing, chat and friends. The part I care about most is how a game feels in your hands: controls, hits that land, enemies that react, and the features that bring players back. Along the way I've worked in almost every kind of game environment: Unity, Godot, Unreal, Three.js, Panda3D, SFML and engines of my own, shipping to PC, Mac, iOS, Android, the web, VR and Apple Vision Pro.
+
+%---------------- EXPERIENCE ----------------
+\section{Experience}
+
+\job{Lead Programmer \& Co-Director, \textit{Heaven Crawler}}{2021 -- 2026}{Carbon Machina Studio}{Mexico}
+\begin{itemize}
+  \item Lead the engineering team on an isometric action roguelite in Unity (C\#): sprints, code reviews, and keeping a large, long-lived codebase clean as the team grew.
+  \item Built the enemy AI on behavior trees, with each mechanical creature getting its own movement and attacks, plus multi-phase bosses driven by state machines and cinematic transitions.
+  \item Built the combat: modular mechanical arms, reactive elemental damage (fire, ice, electricity, corrosion), hit feedback and gamefeel tuning, full-body IK, procedurally generated tower biomes, and FMOD audio.
+  \item I created the game and built it alone from 2019 before scaling it with the team. Grand Prize, Supernova Devs Challenge 2025 (\$500,000 MXN, which we put straight into hiring more engineers). Shown at Gamescom 2025, nominated Most Anticipated at the Game Effect Awards 2025, and has a public demo on Steam.
+\end{itemize}
+
+\vspace{4pt}
+\job{Founder \& Game Developer}{2019 -- 2026}{Critical Slash, my independent studio}{Mexico}
+\vspace{-2pt}
+\game{Release the Slimes}{Godot, GDScript \textperiodcentered\ Android, Web}{Released 2026, Google Play}
+\begin{itemize}
+  \item Made the whole game myself: drop-and-merge slime physics, a door you slide open to send slimes into automatic battles, and 17 hero types plus 7 bosses to fight.
+  \item Progression and economy: 35 boons, 39 staffs with abilities you charge by merging, 32 unlockable mages, and diamonds earned from waves, bosses and a daily reward.
+  \item Integrated AdMob ads and monetization, localized it into 10 languages, and shipped it on Google Play and as a browser build.
+\end{itemize}
+
+\game{Bird Slasher: Save Your Burger}{Godot, GDScript \textperiodcentered\ Android, PC, Web}{2026, playable on the web}
+\begin{itemize}
+  \item Tap-and-drag combo slashing, where one swipe can chain across a whole flock, with projectiles you can parry back at the enemy who threw them.
+  \item 10 bosses over 50 waves with a lineup that changes each run, 35 sword powers, character chests bought with earned coins, an endless mode, AdMob ads, and 10 languages.
+\end{itemize}
+
+\game{Web Plaza}{Unity 6, URP, C\#, Firebase \textperiodcentered\ online multiplayer}{2026, in development}
+\begin{itemize}
+  \item Built the online multiplayer and the social layer on top of it: chat bubbles, friends, parties of four, profiles, and joining a friend wherever they are.
+  \item Built the things to do: physics skateboarding with ollies, flips and grinds on rails, ledges and benches; flying between sky islands; fishing with collectable species; swimming; and drop-in football where bots fill the empty spots.
+  \item Character creator that mixes the parts of ten creatures with dyes and saved looks. I also designed the game and its levels.
+\end{itemize}
+
+\vspace{2pt}
+{\small Also: \textbf{Downbound}, a dig-down roguelite in Godot with six biomes and procedural bosses, and \textbf{Chrimp}, a desktop pet that lives on top of your Windows desktop (Win32 click-through overlay, IK, five minigames).}
+
+\vspace{5pt}
+\job{Software Engineer}{2022 -- 2026}{Good Place Games O\"{U} \& Bowhead Health}{Remote}
+\begin{itemize}
+  \item Built \textbf{Biogame AI} end to end, including an isometric 3D lab in \textbf{Three.js} where AI agents work at research stations and you move around with WASD and mouse. React front end, Python back end, live at biogame.ai.
+  \item Shipped \textbf{Mental Chat AI} in Unity on iOS, Android and Apple Vision Pro: 3D avatars with real-time facial animation and lip-sync, plus a TikTok Live mode where the avatar reads viewer comments and gifts and reacts to them live.
+  \item Built multi-agent research platforms and biosimulations of cell growth and cancer progression for medical research clients: back ends, databases, auth and billing.
+\end{itemize}
+
+\vspace{4pt}
+\job{Professor of Video Game Prototyping}{2022 -- 2023}{Universidad de Artes Digitales}{Guadalajara, Mexico}
+\begin{itemize}
+  \item Taught rapid prototyping, core gameplay loops and clean C\# architecture in Unity. Gave a technical talk at Jalisco Talent Land 2023.
+\end{itemize}
+
+%---------------- MORE PROJECTS ----------------
+\section{More games and projects}
+\begin{itemize}
+  \proj{Cyberdogz 3D Space Battle}{{\color{soft}Gameplay \& network programmer, Unity, Photon.} Online space dogfights for up to 10 players, with three modes (including co-op against bots), a global leaderboard, a full cockpit HUD and Web3 wallet login. The game built a big community on Discord and Telegram, and we kept shipping updates until the token went down with the crypto market.}
+  \proj{SOLBAG}{{\color{soft}Lead programmer, 8th Wall, WebXR, React, Solana.} Location-based web AR: walk around the real world to find token drops and claim them into your wallet, with movement checks against GPS spoofing. It launched publicly and grew a large Telegram and Discord community, with updates until the crypto crash.}
+  \proj{Propermax}{{\color{soft}Lead full-stack, React, Three.js, Mapbox.} Real-estate web app with 3D maps and an AI assistant that drives the interface. Live at propermax.com.}
+  \proj{Vivarium Engine}{{\color{soft}Solo, C\texttt{++}, OpenGL, PhysX.} A 3D engine from scratch: deferred PBR rendering, PhysX, a NavMesh baker, and a live NVIDIA Omniverse connector where several clients edit the same scene at once. Featured at NVIDIA GTC 2021 and on the NVIDIA blog.}
+  \proj{Mecha K.O.}{{\color{soft}Lead gameplay programmer, Unity.} Anime boxing where the armor breaking off your arms is your health bar. Built the destruction system, cel shading, the repair-and-upgrade loop and the Android port.}
+  \proj{Ramen Abyss}{{\color{soft}Solo, Unity 6.} Local co-op roguelike starring a wobbly egg with procedurally animated limbs.}
+\end{itemize}
+
+%---------------- SKILLS ----------------
+\section{What I work with}
+\begin{tabularx}{\textwidth}{@{}p{1.25in}X@{}}
+  \textbf{Gameplay} & Combat, controls and character movement, enemy AI (behavior trees, state machines), bosses, procedural generation, procedural animation and IK, physics, gamefeel, UI and HUD \\[2pt]
+  \textbf{Design} & Game design, level design, progression and in-game economies, boss and encounter design, cinematics, storytelling and worldbuilding \\[2pt]
+  \textbf{Features} & Online multiplayer and social systems (chat, friends, parties), ads and monetization, localization, save systems, editor tools \\[2pt]
+  \textbf{Engines} & Unity, Godot, Unreal Engine, Three.js, Panda3D, custom-built game engines \textperiodcentered\ FMOD, Photon \\[2pt]
+  \textbf{Languages} & C\#, GDScript, TypeScript / JavaScript, C\texttt{++}, Python, GLSL / HLSL \\[2pt]
+  \textbf{Web \& back end} & React, Node.js, FastAPI, Firebase, Neo4j, Docker, Google Cloud \\[2pt]
+  \textbf{Platforms} & PC (Steam), Mac, Android, iOS, Web, VR, Apple Vision Pro \\
+\end{tabularx}
+
+%---------------- EDUCATION ----------------
+\section{Education}
+\job{B.S. in Game Development Engineering}{2018 -- 2021}{Universidad de Artes Digitales}{Guadalajara, Mexico}
+{\small For my final class I built Vivarium Engine, a 3D game engine in C\texttt{++} with a live NVIDIA Omniverse connector. It got me invited to present at NVIDIA GTC 2021.}
+
+\vspace{14pt}
+\begin{center}
+{\color{soft}Most of my games are free to play at} \href{https://criticalslash.com}{\textbf{\color{accent}criticalslash.com}}{\color{soft}, several of them right in the browser. Have a go.}
+\end{center}
+
+\end{document}

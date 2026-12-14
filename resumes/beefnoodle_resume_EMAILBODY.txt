@@ -1,0 +1,54 @@
+JUAN MIGUEL CERDA ORDAZ (Mick Ordaz)
+Technical Game Designer | Game Design + Engineering | Unity & C# | Systems & Simulation
+(+52) 452 179 5154 | mickordaz@gmail.com
+Portfolio: https://mickordaz.github.io/Portfolio/
+LinkedIn: https://linkedin.com/in/juan-miguel-cerda-ordaz | GitHub: https://github.com/mickordaz
+
+------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------
+A hybrid game designer and engineer with 7+ years in Unity and C#. I've co-directed and led the programming on an award-winning game, so I design systems AND build them: paper-prototyping and in-engine prototyping, writing feature specs, cutting what isn't working, and shipping clean, extensible C# alongside the engineering team. I'm drawn to systems-driven and simulation games with strong setting and story, and I've built both emergent simulation systems and the deeper engine-level tech underneath them. Based in Mexico, I work North American hours, remotely, with a low ego and a lifelong-learner streak.
+
+------------------------------------------------------------
+EXPERIENCE
+------------------------------------------------------------
+Lead Programmer & Co-Director (Design + Engineering) — Carbon Machina Studio, Mexico (2021–2026)
+- Sat at the design/engineering seam on Heaven Crawler: co-directed the creative vision (setting, characters, systems) while leading the programming — designing gameplay systems, writing and maintaining specs, prototyping features, deciding what to cut, and implementing production logic in clean, extensible C#.
+- Worked side by side with artists and engineers on feature and art/SFX integration, ran sprints, and prioritized ruthlessly. Grand Prize, Supernova Game Devs Challenge 2025 (unanimous); showcased at Gamescom.
+
+Founder, Developer & Tech Lead — Critical Slash (Independent Studio), Mexico (2019–2026)
+- Designed and built an entire systems-driven, story-first game in Unity from scratch — mechanics, progression, and setting — and shipped it as an award-winning public demo, iterating from real player feedback.
+
+Game & Simulation Engineer — Bowhead Health & Good Place Games OÜ, Remote (2022–2026)
+- Shipped Unity titles on iOS and Android and built emergent simulation systems (modeling cell behavior, growth, and progression) — directly relevant to making a simulated world feel alive rather than static.
+
+Professor of Video Game Prototyping — Universidad de Artes Digitales, Guadalajara, Mexico (2022–2023)
+- Taught game design and rapid prototyping in Unity — running design processes, critiquing systems, and communicating technical and design ideas clearly to a mixed audience.
+
+------------------------------------------------------------
+SELECTED PROJECTS
+------------------------------------------------------------
+Heaven Crawler (Co-Director & Lead Programmer, 2019–2026) — Unity, C#, Systems Design, Procedural Generation, Behavior Trees
+- Shipped, award-winning, systems-driven game (Grand Prize, Supernova Devs Challenge 2025; Gamescom). Designed and implemented interlocking systems — modular builds and gear, emergent enemy behavior, procedural generation, and a roguelite meta-progression loop — inside a strong setting and story.
+
+Vivarium Engine (Solo Engine Developer, 2020–2021) — C++, OpenGL, PhysX, Simulation, Tools
+- Built a custom simulation-capable engine and its editor tools from scratch (real-time physics, multi-client sync; presented at Nvidia GTC 2021). I understand the deeper engine-level systems a game's design and tooling sit on.
+
+Chrimp Desktop Pet (Solo Designer & Developer, 2026) — Unity, C#, AI, IK
+- Designed and built a delightfully simple, critter-filled game: little creatures with their own AI behaviors and five bite-sized minigames — accessible, charming, easy to pick up.
+
+Other games: Ramen Abyss (co-op roguelike), Slug Slayer (Boids/flocking AI), Mecha K.O., Cyberdogz (online multiplayer), American Trail, Mental Chat AI (shipped iOS/Android).
+Systems & AI: Biogame AI (multi-agent simulation), Doppelbio, Minicule.
+
+------------------------------------------------------------
+EDUCATION
+------------------------------------------------------------
+B.S. in Game Development Engineering — Universidad de Artes Digitales, Guadalajara, Mexico (2018–2021)
+
+------------------------------------------------------------
+SKILLS
+------------------------------------------------------------
+Design: Systems & Simulation Design, Paper & In-Engine Prototyping, Feature Specs, Meta-Progression, Narrative/Setting-driven Design, Design Documentation, Prioritization & Scope Cutting.
+Engineering: Exceptional C#, Unity, Clean & Extensible Architecture, Gameplay Systems, Editor Tooling, Engine-level Systems, C++, Performance Optimization.
+Collaboration: Cross-team work with Art & Engineering, Art/SFX Integration, Clear Technical & Non-technical Communication, Agile, Independent & Low-ego.
+Tools: Unity, Git / GitHub, GitHub Copilot, FMOD, Photon.

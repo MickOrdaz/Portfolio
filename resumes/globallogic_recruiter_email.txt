@@ -1,0 +1,85 @@
+GLOBALLOGIC — REPLY TO SOLANA BARBOSA SALVATORI (Senior IT Talent Acquisition, GlobalLogic)
+Channel: LinkedIn message (reply there, and/or email if she gives one)
+Attach: globallogic_resume.pdf
+
+Role signals from her message: C++ + Win32, advanced English, remote, "enterprise
+planning and transformation initiatives" (GlobalLogic = Hitachi; IT services /
+client delivery). Benefits listed are Mexican statutory (aguinaldo 30 days, prima
+vacacional 50%, fondo de ahorro 13%, vales) => this is a Mexico-based role.
+
+KEY: she sourced you FOR the game background — "your extensive experience as a
+Lead Unity at Bowhead Health and your background in developing complex game
+systems and applications." So the CV leans into Unity and games as proof of
+complex-systems ability, with C++/Win32 leading because that's the requirement.
+
+---------------------------------------------------------------------------
+SUBJECT (if email): Juan Miguel Cerda Ordaz — C++ / Win32 Resume
+---------------------------------------------------------------------------
+
+Hi Solana,
+
+Thanks for reaching out, and no apology needed — this one genuinely caught my
+attention.
+
+C++ and Win32 are both squarely in my background. I built a 3D game engine from
+scratch in C++ — deferred PBR rendering, PhysX integration, and a real-time
+multi-client scene synchronization layer — which made me an Nvidia Featured
+Developer and got me invited to present at Nvidia GTC 2021. I also wrote a
+compiler that translates a custom language directly to assembly. On the Win32
+side, I built a native Windows desktop application that runs as a transparent,
+always-on-top overlay over the entire desktop rather than inside a window —
+mouse click-through so input passes straight to the apps underneath, characters
+that walk across the real desktop and rest against the edges of other
+application windows, and real-time reactions to whatever audio is playing.
+
+You mentioned my background in complex game systems, and that's exactly the
+throughline. I lead the engineering on Heaven Crawler, which won the Grand Prize
+at the Supernova Devs Challenge 2025 by unanimous decision and was showcased at
+Gamescom — behavior-tree AI, multi-phase boss state machines, procedural
+generation, and constant performance work. Shipping games is what taught me to
+build systems that stay clean and fast under real constraints.
+
+Alongside that I've spent the last 4+ years working fully remote and in English
+with a distributed international team, delivering production full-stack and
+cloud systems (Python/FastAPI, React/TypeScript, Docker, Google Cloud) for
+medical and enterprise clients — so the client-delivery side is familiar too.
+
+My resume in English is attached. There's more detail, with video and
+screenshots of the work, at https://mickordaz.github.io/Portfolio/
+
+Two quick questions so I can gauge fit properly:
+  1. What does the C++/Win32 work actually look like day to day — is it a
+     greenfield component, or maintaining and modernizing an existing codebase?
+  2. Roughly what C++ standard and toolchain is the team on?
+
+I'm based in Mexico and set up for fully remote work, so the logistics are
+simple on my end. Happy to jump on a call whenever suits you.
+
+Best regards,
+Juan Miguel Cerda Ordaz (Mick Ordaz)
+mickordaz@gmail.com · (+52) 452 179 5154
+linkedin.com/in/juan-miguel-cerda-ordaz
+mickordaz.github.io/Portfolio
+
+---------------------------------------------------------------------------
+NOTES BEFORE SENDING
+---------------------------------------------------------------------------
+- SEND TODAY. Her message is already 4 days old; recruiter pipelines move fast
+  and "responsive" is itself a signal.
+- She wrote "Lead Unity at Bowhead Health" — she's blended two of your roles.
+  The reply states what you actually did without making a point of it. Don't
+  call out the error.
+- Games and Unity are ASSETS here, not liabilities — she sourced you for them.
+  The resume leads with C++/Win32 (the requirement) and uses the game
+  engineering as evidence of complex real-time systems work. Don't hide it.
+- Salary: she didn't ask. Don't volunteer a number. If she asks, ask for the
+  band first ("what range is budgeted for the role?").
+- WIN32 CLAIMS are now described at the BEHAVIOR level, not the API level —
+  everything stated is something you built and can demo. Earlier drafts named
+  specific Windows APIs (WASAPI loopback, window enumeration) that were inferred
+  from the feature list, not from your code; those are removed. Only add an API
+  name back if you know you called it and can discuss it.
+- Expect "how did you do the click-through / always-on-top?" in a screen. Skim
+  your own Chrimp window-setup code once before the call so the answer is fluent.
+- If it compiles to 3 pages, the first cut is the Mecha K.O. narrative bullet,
+  then the Professor entry's second clause. Do not cut the Win32 bullets.

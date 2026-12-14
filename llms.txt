@@ -1,60 +1,70 @@
 # Juan Miguel Cerda Ordaz (Mick Ordaz)
 
-> Game Development Engineer, Software Engineer & Technical Lead. Creator of Heaven Crawler, Grand Prize winner at the Supernova Devs Challenge 2025, showcased at Gamescom. 7+ years building games and software in Unity, C++, and modern full-stack/AI systems.
-
-## About
-
-Juan Miguel Cerda Ordaz (Mick Ordaz) is a Game Development Engineer and Software Engineer based in Mexico. He is the founder of Critical Slash (independent game studio) and Lead Programmer & Co-Director at Carbon Machina Studio. He has shipped games and software on iOS, Android, PC (Steam), Apple Vision Pro, and the web. His background spans Unity game development, C++ engine programming, full-stack web development, and production multi-agent AI systems (LangGraph, Claude API, agent swarms) for biomedical and cancer research.
-
-Portfolio: https://mickordaz.github.io/Portfolio/
-
-## Key Achievements
-
-- Grand Prize, Supernova Devs Challenge 2025 (unanimous jury) — Heaven Crawler ($500,000 MXN prize)
-- Official showcase at Gamescom 2025 and Latin American Game Showcase — Heaven Crawler
-- Most Anticipated Game Nominee, Game Effect Awards 2025 — Heaven Crawler
-- Official Indie Showcase, Mexican Entertainment System 2025-2026 — Heaven Crawler
-- Featured Developer at Nvidia GTC 2021 — Vivarium Engine
-- Technical Speaker at Jalisco Talent Land 2023
-
-## Games
-
-- Heaven Crawler: Action-adventure roguelite dungeon crawler built in Unity over 6 years. Grand Prize 2025. Behavior-tree enemy AI, multi-phase colossal bosses, procedural generation, full-body IK, reactive elemental combat. Active Steam demo.
-- Chrimp Desktop Pet: Desktop companion game using Win32 API for a transparent, always-on-top, click-through overlay. Full IK rig, five AI-driven minigames. Coming to Steam.
-- Mecha K.O.: Narrative-driven real-time 3D boxing game with structural destruction, cel/toon shading, procedural animation, and branching dialogue. Arms physically break apart — destruction is the health system.
-- Ramen Abyss: Local co-op roguelike with wobbly physics and procedural animation built in Unity 6.
-- American Trail: Narrative game-jam adventure about climate migration (Unity).
-- Skate & Slash: Skateboard hack-and-slash prototype built in under 20 hours (Unity).
-- Slug Slayer: Rain World-inspired physics prototype with Boids AI, built in 1 day (Unity).
-- Cyberdogz: Online 3D multiplayer space shooter built with Photon Networking (Unity).
-- SOLBAG: Location-based Web AR crypto-airdrop hunt built with Niantic 8th Wall (WebXR, Solana).
-
-## Tools, Engines & Software
-
-- Biogame AI: Production SaaS multi-agent LLM platform for biomedical research with an isometric 3D lab. Lab Director AI orchestrates specialized sub-agents across 8+ live biomedical databases. Live at biogame.ai.
-- Doppelbio: Multi-agent AI research automation platform. Real-time WebSocket agent collaboration, high-fidelity 3D cell/molecular biosimulations, and knowledge-graph pipelines for drug discovery.
-- Minicule: Biomedical research platform with AI-powered interactive knowledge graphs and dendrograms. Live at minicule.com.
-- Docs Slayer: AI documentation engine for game studios — connects to GitHub, deep-scans source code with Gemini, and generates living docs. Live in closed beta.
-- Vivarium Engine: Custom C++ 3D engine with deferred PBR rendering, PhysX, VR, NavMesh baking, and live Nvidia Omniverse multi-client sync. Featured at Nvidia GTC 2021.
-- Exact Agent: Enterprise no-code AI agent platform; built a real-time 3D AI news presenter with lip-sync.
-- Mental Chat AI: Unity conversational AI companion for iOS, Android, and Apple Vision Pro with real-time 3D avatars, facial animation, and lip-sync.
-- Propermax: Real estate platform with interactive 3D maps, AI valuations, and an AI agent controller. Live at propermax.com.
-- Bowhead Health: Precision-medicine web portal with a custom scroll-driven 3D animation system. Live at bowheadhealth.com.
-
-## Skills
-
-Unity, C#, C++, Python, JavaScript, TypeScript, React, Three.js, FastAPI, Node.js, LangGraph, Claude API, Gemini AI, Neo4j, ChromaDB, Firebase, Docker, iOS, Android, visionOS, WebXR, Agile/Scrum, Behavior Trees, Procedural Generation, Procedural Animation, Inverse Kinematics, Multiplayer/Networking, OpenGL, DirectX, Nvidia Omniverse, Multi-Agent AI Systems, RAG Pipelines
-
-## Experience
-
-- Founder, Developer & Tech Lead — Critical Slash (2019-2026)
-- Lead Programmer & Co-Director — Carbon Machina Studio (2021-2026)
-- Professor of Video Game Prototyping — Universidad de Artes Digitales (2022-2023)
-- Software Engineer, AI/Full-Stack & Medical Systems — Bowhead Health & Good Place Games OÜ (2022-2026)
+> Game development engineer, software engineer and technical lead based in Mexico. Creator of Heaven Crawler, Grand Prize winner at the Supernova Devs Challenge 2025 ($500,000 MXN), showcased at Gamescom 2025. Builds gameplay, enemy AI, procedural animation, custom engines, and the full-stack and AI software around games. Open to game and software engineering roles.
 
 ## Contact
 
-- Portfolio: https://mickordaz.github.io/Portfolio/
 - Email: mickordaz@gmail.com
+- Portfolio: https://mickordaz.github.io/Portfolio/
+- CV: https://mickordaz.github.io/Portfolio/docs/Juan_Miguel_Cerda_Ordaz_CV_2026_Game_Engineer.pdf
 - LinkedIn: https://www.linkedin.com/in/juan-miguel-cerda-ordaz
 - GitHub: https://github.com/mickordaz
+- Studio: https://criticalslash.com/
+
+## Key achievements
+
+- Grand Prize, Supernova Devs Challenge 2025 (unanimous jury): Heaven Crawler, $500,000 MXN
+- Official showcase at Gamescom 2025 and Latin American Game Showcase: Heaven Crawler
+- Most Anticipated Game nominee, Game Effect Awards 2025: Heaven Crawler
+- Official indie showcase, Mexican Entertainment System 2025–2026: Heaven Crawler
+- Featured developer at NVIDIA GTC 2021: Vivarium Engine
+- Technical speaker at Jalisco Talent Land 2023
+
+## Games
+
+- [Heaven Crawler](https://mickordaz.github.io/Portfolio/projects/heaven-crawler/): Isometric action roguelite. Six years solo, then a full team. Grand Prize winner. Role: Lead Programmer · Co-Director. Stack: Unity, C#, FMOD, Procedural Generation, Behavior Trees, Inverse Kinematics.
+- [Web Plaza](https://mickordaz.github.io/Portfolio/projects/web-plaza/): A multiplayer playground on floating sky islands: fly, skate, fish and play football. Role: Solo Developer. Stack: Unity 6, C#, URP, Multiplayer, Firebase.
+- [Bird Slasher: Save Your Burger](https://mickordaz.github.io/Portfolio/projects/bird-slasher/): Pixel arcade slasher. Swipe through flocks, chain combos, save your burger. Role: Solo Developer. Stack: Godot, GDScript, Android, Web.
+- [Release the Slimes](https://mickordaz.github.io/Portfolio/projects/release-the-slimes/): Merge slimes, open the gate, let them loose on the heroes at your tower. Role: Solo Developer. Stack: Godot, GDScript, Android, Web.
+- [Downbound](https://mickordaz.github.io/Portfolio/projects/downbound/): Dig down, dodge the Pressure, build a strange arsenal. A roguelite in Godot. Role: Solo Developer. Stack: Godot, GDScript, Roguelite, Procedural Generation.
+- [Chrimp Desktop Pet](https://mickordaz.github.io/Portfolio/projects/chrimp/): A chicken-shrimp that lives on top of your desktop and plays five minigames. Role: Solo Developer. Stack: Unity, C#, Windows Win32 API, URP, Cinemachine, Unity Behavior, Inverse Kinematics.
+- [Ramen Abyss](https://mickordaz.github.io/Portfolio/projects/ramen-abyss/): A wobbly egg with procedural limbs in a local 2-player co-op roguelike. Role: Solo Developer. Stack: Unity, C#, Multiplayer, Procedural Animation.
+- [Mecha K.O.](https://mickordaz.github.io/Portfolio/projects/mecha-ko/): Anime boxing where the armor breaking off your arms is your health bar. Role: Lead Gameplay & Tech Programmer. Stack: Unity, C#, URP, Cel Shading, Real-time Destruction.
+- [Cyberdogz 3D Space Battle](https://mickordaz.github.io/Portfolio/projects/cyberdogz/): Online 3D space dogfights with Photon, Web3 wallets and up to 10 pilots. Role: Gameplay & Network Programmer. Stack: Unity, C#, Photon Networking.
+
+## Engines and tools
+
+- [Vivarium Engine](https://mickordaz.github.io/Portfolio/projects/vivarium-engine/): A custom C++ 3D engine with live NVIDIA Omniverse sync. My final university project. Role: Solo Engine Developer. Stack: C++, OpenGL, DirectX, Nvidia Omniverse API, PhysX.
+- [Docs Slayer](https://mickordaz.github.io/Portfolio/projects/docs-slayer/): An AI documentation engine for game studios. Approve with [SLAY], reject with [VOID]. Role: Solo Founder & Full-Stack Engineer. Stack: React 19, TypeScript, TanStack Start, Hono, Cloudflare Workers, Gemini AI, Firebase, Tiptap, Tailwind CSS, Vercel.
+
+## AI and software
+
+- [Biogame AI](https://mickordaz.github.io/Portfolio/projects/biogame/): A multi-agent AI research lab inside an isometric 3D workspace. Role: Sole Developer & Architect. Stack: React, TypeScript, Three.js, Python, FastAPI, LangGraph, Claude API, Neo4j, ChromaDB, Firebase, Stripe, Docker.
+- [Doppelbio](https://mickordaz.github.io/Portfolio/projects/doppelbio/): A Lab Director AI that spawns specialist agents and writes the research report. Role: Sole Developer & Architect. Stack: Python, FastAPI, React, TypeScript, Claude API, Neo4j, ChromaDB, Firebase, WebSockets, Docker.
+- [Minicule](https://mickordaz.github.io/Portfolio/projects/minicule/): Knowledge graphs and dendrograms built from live biomedical databases. Role: Full-Stack Developer. Stack: React, Neo4j, PubMed API, OpenAlex, USPTO.
+- [Exact Agent](https://mickordaz.github.io/Portfolio/projects/exact-agent/): No-code enterprise AI agents, plus a talking 3D AI news presenter. Role: Agent Features Developer. Stack: Node.js, AWS KMS, React, AI Agent Core.
+- [Mental Chat AI](https://mickordaz.github.io/Portfolio/projects/mental-chat-ai/): A mental-health companion with lip-synced 3D avatars on iOS and Vision Pro. Role: Lead Programmer. Stack: Unity, C#, iOS, visionOS, AI Chat API, 3D Avatars.
+- [Propermax](https://mickordaz.github.io/Portfolio/projects/propermax/): Real-estate web app with 3D maps and an AI agent that drives the interface. Role: Lead Fullstack Developer. Stack: React, Three.js, Mapbox SDK, AI Chat Agent.
+- [Bowhead Health](https://mickordaz.github.io/Portfolio/projects/bowhead-health/): A precision-medicine website with a scroll-driven 3D animation system. Role: Web Frontend Developer. Stack: React, TailwindCSS, Node.js, GSAP, Scroll-Driven Animations.
+- [SOLBAG](https://mickordaz.github.io/Portfolio/projects/solbag/): Pokémon GO-style web AR for hunting crypto token drops with 8th Wall and Solana. Role: Lead Programmer. Stack: Niantic 8th Wall, WebXR, React, Solana SDK.
+
+## Jams and prototypes
+
+- [American Trail](https://mickordaz.github.io/Portfolio/projects/american-trail/): A climate-migration story built in one week for the Just Play 2024 Climate Jam. Role: Lead Programmer & Tools Developer. Stack: Unity, C#.
+- [Skate & Slash](https://mickordaz.github.io/Portfolio/projects/skate-slash/): A skateboard that is also a sword. Only tricks hurt enemies. Role: Solo Developer. Stack: Unity, C#.
+- [Slug Slayer](https://mickordaz.github.io/Portfolio/projects/slug-slayer/): A Rain World-inspired slug hunting boid-swarm prey before the rain floods the level. Role: Lead Developer. Stack: Unity, C#, Boids Algorithm.
+
+## Experience
+
+- 2019 – 2026: Founder, developer & tech lead, Critical Slash (Independent studio, Mexico).
+- 2021 – 2026: Lead programmer & co-director, Carbon Machina Studio (Mexico).
+- 2022 – 2026: Software engineer, AI, full-stack & medical systems, Bowhead Health & Good Place Games OÜ (Remote).
+- 2022 – 2023: Professor of video game prototyping, Universidad de Artes Digitales (Guadalajara, Mexico).
+- 2018 – 2021: B.S. in Game Development Engineering, Universidad de Artes Digitales, Guadalajara.
+
+## Skills
+
+- Languages: C#, C++, GDScript, Python, JavaScript, TypeScript, GLSL / HLSL
+- Engines & graphics: Unity, Unreal Engine, Godot, Custom C++ / OpenGL engines, PhysX, Shader Graph
+- Gameplay & systems: Core gameplay, Gamefeel & polish, Behavior trees, Procedural animation & IK, Procedural generation, Multiplayer (Photon), XR / Vision Pro
+- Web, backend & AI: React, Three.js, Node.js, FastAPI, Firebase, Docker, LangGraph, Claude API, Gemini, Neo4j, ChromaDB, RAG

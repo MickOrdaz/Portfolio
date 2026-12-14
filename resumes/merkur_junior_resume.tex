@@ -1,0 +1,197 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Game Developer $|$ Unity \& C\# $|$ Gameplay, UI \& Systems} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Unity and C\# developer with 7+ years of hands-on experience building and shipping games --- including leading the engineering team on Heaven Crawler (winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 and showcased at Gamescom). I've built gameplay systems, complex UI, animation, VFX, RNG-driven reward systems, a real-money (crypto) win/loss economy, and simulations from mathematical models, always with a strong focus on OOP and clean, maintainable code. I'm new to casino and slot games specifically, but I learn fast --- and I'd love to bring this experience into the domain, contribute in a collaborative Agile (Scrum) team, and keep growing.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Led the engineering team as Tech Lead and Main Programmer for \textit{Heaven Crawler} (roguelite) and \textit{Mecha K.O.} (action boxing); architected core gameplay systems, RNG-driven logic, UI/VFX feedback loops, and custom editor tools.}
+        \resumeItem{Provided technical mentorship and guidance to team developers, ran code reviews, established clean coding standards, and optimized performance/memory across PC and mobile targets.}
+        \resumeItem{Co-directed creative vision; managed release builds and resolved workflow roadblocks. Winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 (Heaven Crawler) and showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and spent 6 years solo-developing \textit{Heaven Crawler} in Unity, architecting RNG-driven procedural generation and modular reward systems from scratch; later partnered with Carbon Machina Studio to continue development, transitioning to lead the expanded team as Tech Lead and Co-Director.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Unity Developer \& Software Engineer}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Developed Unity apps targeting iOS and Android, and built simulations modeling probabilistic behavior directly from mathematical models --- fluent at turning math into clean, reliable game logic and picking up unfamiliar codebases quickly.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught gameplay programming, OOP, and clean software design patterns in Unity, mentoring students to write maintainable, well-architected C\# from idea to playable build.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Cyberdogz 3D Space Battle} $|$ \emph{Unity, C\#, Photon, Web3 Wallets} $|$ Gameplay \& Network Programmer}{2022}
+          \resumeItemListStart
+            \resumeItem{Online multiplayer space shooter with a real-money (USDT) stakes economy: in wager matches, every kill paid out USDT and every death cost you USDT, settled through connected Web3 wallets --- real-money win-and-loss reward systems, the economic core of casino-style gameplay, on top of Photon real-time networking.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Unity UI, VFX, Procedural/RNG, FMOD, URP} $|$ Lead Programmer \& Co-Director}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Award-winning action roguelite (Grand Prize, Supernova Devs Challenge 2025; Gamescom). Built the complex in-game UI --- window system, inventory, HUD, shop, and upgrade screens with custom transitions, VFX, and audio (FMOD) --- with heavy feedback and juice on every interaction.}
+            \resumeItem{Engineered RNG-driven procedural generation and modular reward / progression systems (drop rates, upgrades, unlocks), designed for clean reuse and maintainable, high-performance behavior.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mecha K.O.} $|$ \emph{Unity, C\#, URP, Shader Graph, VFX, Proc. Animation} $|$ Lead Gameplay Programmer}{2024}
+          \resumeItemListStart
+            \resumeItem{Real-time 3D game with custom URP toon shaders, a real-time destruction VFX system, procedural animation, and a solo Android port --- strong emphasis on visual feedback and polish, the same craft that makes slot celebrations feel great.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mental Chat AI} $|$ \emph{Unity, C\#, iOS, Android, visionOS} $|$ Lead Programmer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Built interactive 3D avatars with real-time facial animation, lip-sync, and spatial UI on Apple Vision Pro, optimizing rendering and memory usage for smooth client-side performance.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{Other Unity Projects:} Chrimp Desktop Pet \textit{(weighted-RNG collection, five minigames)}, Ramen Abyss \textit{(local co-op, Unity 6)}, American Trail, Slug Slayer \textit{(Boids AI)}, Skate \& Slash \quad \textbf{Other:} Biogame AI, Vivarium Engine \textit{(C++/GTC 2021)}, Docs Slayer, Minicule \textit{(live)}, Propermax \textit{(live)}}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C\#, C++, Python, JavaScript, TypeScript, GLSL/HLSL} \\
+     \textbf{Platforms}{: iOS, Android, PC (Steam), VR/XR (visionOS, Apple Vision Pro)} \\
+     \textbf{Engines \& Tools}{: Unity, URP, Shader Graph, Unreal Engine, Git, Unity Profiler, FMOD, Photon} \\
+     \textbf{Specialties}{: OOP \& Design Patterns, Clean \& Maintainable Code, Gameplay Systems, Complex UI, Animation \& VFX (feedback/juice), Procedural \& RNG/Reward Systems, Agile/Scrum, Team Collaboration} \\
+    }}
+ \end{itemize}
+
+\end{document}

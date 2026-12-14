@@ -1,0 +1,217 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Software Engineer \& Technical Lead $|$ Real-Time Systems \& Engine Development} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 \quad
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} \quad
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} \quad
+    \mbox{\href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe~\underline{mickordaz.github.io/Portfolio}}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Software engineer and technical lead with 7\texttt{+} years building complex, high-performance real-time applications. \textbf{Nvidia Featured Developer (GTC 2021)} for a 3D game engine built from scratch in \textbf{C\texttt{++}} --- deferred PBR rendering, PhysX, and real-time multi-client scene synchronization. Led the engineering team on \textit{Heaven Crawler}, \textbf{unanimous Grand Prize winner at the Supernova Devs Challenge 2025} and an official Gamescom showcase title. Extensive experience spanning low-level C\texttt{++} systems, Win32 native applications, custom compilers, deep Unity gameplay and performance engineering, and production cloud infrastructure. \textbf{4\texttt{+} years fully remote} with distributed international teams; \textbf{advanced English}; based in Mexico.}
+\vspace{-4pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C\texttt{++}, C\#, Python, TypeScript, JavaScript, Assembly, GLSL / HLSL} \\
+     \textbf{Windows \& Native}{: \textbf{Win32 API}, Windows Desktop Applications, Transparent \& Always-On-Top Overlays, Window Management \& Input Handling, DirectX, OpenGL, Windows Build \& Packaging} \\
+     \textbf{Engines \& Real-Time Systems}{: Unity, Unreal Engine, Custom C\texttt{++} Engines, Core Gameplay Engineering, Core Systems \& Mechanics, Enemy AI \& Behavior Trees, State Machines, Procedural Generation, Inverse Kinematics, Physics (PhysX), Gamefeel \& Polish, VFX \& Shaders, Editor Tooling, FMOD, Photon} \\
+     \textbf{Architecture \& Backend}{: Systems Architecture, OOP \& Design Patterns, Memory Management, Multithreading \& Real-Time Loops, Compilers \& Code Generation, Client-Server \& Real-Time Networking, REST APIs \& WebSockets, React, FastAPI, Node.js, Neo4j} \\
+     \textbf{Performance}{: CPU/GPU Profiling, Memory \& Allocation Profiling, Frame-Time \& Latency Optimization, Unity Profiler, Frame Debugger, Xcode Instruments} \\
+     \textbf{Platforms \& Tools}{: Windows / PC (Steam), iOS, Android, visionOS (Apple Vision Pro), Web; Git / GitHub, Docker, CMake, Visual Studio, Google Cloud, Firebase, Agile / Scrum, Code Review} \\
+     \textbf{Spoken Languages}{: Spanish (native), \textbf{English (advanced)}} \\
+    }}
+ \end{itemize}
+\vspace{-14pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer --- Unity, Full-Stack \& AI Systems}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built and shipped \textit{Mental Chat AI} in \textbf{Unity} on iOS and Android --- interactive 3D avatars with real-time facial animation and lip-sync --- plus a separate \textbf{Apple Vision Pro (visionOS)} build with spatial UI, and a TikTok Live integration where the AI reads viewer comments and gifts in real time and reacts with contextual animations over a live client-server connection.}
+        \resumeItem{Architected multi-agent AI platforms and data pipelines integrating \textbf{8\texttt{+} live external enterprise APIs} (PubMed, ClinicalTrials.gov, UniProt, OpenAlex, USPTO, EPO), with Python/FastAPI backends, React/TypeScript frontends, Neo4j and vector databases, containerized with Docker and deployed on Google Cloud Run.}
+        \resumeItem{Delivered production software for medical research and enterprise clients as part of a distributed international team --- \textbf{working fully remote in English for 4\texttt{+} years}, from requirements gathering through deployment and ongoing support. Also built biosimulations modeling cell behavior, growth patterns, and cancer progression.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Led a multidisciplinary engineering team building core gameplay, enemy AI (Behavior Trees), procedural generation, complex UI, animation, physics, VFX, and custom editor tooling in \textbf{Unity} and Unreal --- running Agile sprints, conducting \textbf{code reviews}, and keeping architecture clean and scalable as the team grew.}
+        \resumeItem{Owned systems architecture across a large, long-lived codebase --- state machines, decision and behavior systems, data-driven configuration, and internal developer tools --- and profiled and optimized CPU and memory performance across PC and mobile targets.}
+        \resumeItem{Co-directed the creative vision, characters, story, and gameplay as the IP's original creator; managed release builds and resolved cross-team technical roadblocks. \textbf{Unanimous Grand Prize, Supernova Devs Challenge 2025}; showcased at \textbf{Gamescom} and the Latin American Game Showcase.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and spent 6 years solo-developing \textit{Heaven Crawler} in Unity --- architecting every core system from scratch through to a fully playable, publicly demoed game played by thousands --- before partnering with Carbon Machina Studio and co-leading a full production team to scale it toward commercial release.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught rapid prototyping and gameplay fundamentals in Unity, mentoring advanced students on scalable, maintainable C\# codebases, OOP principles, and software design patterns --- strong communication and the ability to explain low-level technical concepts to cross-functional audiences.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Selected Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Behavior Trees, Procedural Gen, IK, URP} $|$ Lead Programmer}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Action-adventure roguelite dungeon crawler. \textbf{Unanimous Grand Prize, Supernova Devs Challenge 2025}; Most Anticipated Game Nominee, Game Effect Awards 2025; Official Indie Showcase, Mexican Entertainment System 2025--2026; \textbf{Gamescom} \& Latin American Game Showcase. Active public Steam demo with organic traction from streamers, content creators, and game press.}
+            \resumeItem{Built the enemy AI on \textbf{Behavior Trees} with distinct per-creature attack and movement states, multi-phase colossal boss encounters driven by their own \textbf{state machines} and cinematic transitions, and a reactive elemental combat system (fire, ice, electricity, corrosion); plus \textbf{procedurally generated} dungeon biomes with unique room and trap logic, a full \textbf{inverse kinematics} animation rig, a modular gear system, and the roguelite meta-progression loop.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vivarium Engine} $|$ \emph{C\texttt{++}, OpenGL, DirectX, PhysX, Nvidia Omniverse} $|$ Solo Developer}{2020 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Built a complete 3D game engine \textbf{from scratch in C\texttt{++}}: a custom scene graph with hierarchical game objects and a modular component system, a resource manager, a deferred physically-based rendering pipeline, VR support, a NavMesh baker, and integrated \textbf{PhysX} for rigidbodies, joints, and collision.}
+            \resumeItem{Engineered a \textbf{real-time multi-client synchronization} connector letting multiple clients concurrently edit and view shared 3D scene state, including shared physics transforms --- one of the first independent Nvidia Omniverse integrations, built while the platform was still in early development.}
+            \resumeItem{\textbf{Invited to present at Nvidia GTC 2021} and featured on the official Nvidia developer blog. Also built the supporting tooling: transform gizmos, a camera animator, and scene serialization.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Chrimp} $|$ \emph{\textbf{Win32 API}, C\texttt{++} / C\#, Unity, URP} $|$ Solo Developer}{2026}
+          \resumeItemListStart
+            \resumeItem{A Windows desktop application built directly against the \textbf{Win32 API}: a \textbf{transparent, always-on-top overlay} rendered over the entire desktop rather than inside a window, with \textbf{mouse click-through} so input passes straight to the applications underneath while the pets themselves stay interactive.}
+            \resumeItem{Pets roam the real desktop and rest against other windows. Runs as a \textbf{low-footprint background process} with persistent save state, a full IK animation rig, and five real-time minigame simulations each with its own autonomous AI --- one reacting to live system audio. Releasing on Steam.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Custom Language Compiler} $|$ \emph{C\texttt{++}, Assembly} $|$ Solo Developer}{2019 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Wrote a compiler translating a proprietary programming language directly to assembly --- lexing, parsing, AST construction, and code generation. Low-level systems work that underpins how I reason about memory, performance, and what the machine actually executes.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Biogame AI} $|$ \emph{Python, FastAPI, React, Three.js, Neo4j, Docker, GCP} $|$ Sole Architect}{2024 -- 2025}
+          \resumeItemListStart
+            \resumeItem{Multi-agent AI research SaaS with a real-time isometric 3D virtual lab in Three.js. Delivered end-to-end: agent orchestration, 12\texttt{+} tool modules, live database integrations, Neo4j knowledge graph, authentication and per-user data isolation, Stripe billing, 16-language internationalization, and containerized deployment on Google Cloud Run. Live at \underline{biogame.ai}.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{Other Unity Projects:} \textbf{Mecha K.O.} \textit{(Boxing game)}, \textbf{Mental Chat AI} \textit{(iOS / Android / visionOS)}, Ramen Abyss \textit{(Unity 6 co-op)}, Cyberdogz \textit{(Photon multiplayer)}, Slug Slayer \textit{(Boids AI)}, American Trail \textit{(game jam)}, Skate \& Slash \textit{(prototype)}}
+      \vspace{2pt}
+      \item \small{\textbf{Other Software Projects:} Docs Slayer \textit{(AI documentation engine)}, Doppelbio \textit{(multi-agent AI research)}, Minicule \textit{(biomedical knowledge graphs)}, Propermax \textit{(3D maps, AI valuations)}, Exact Agent \textit{(3D AI presenter)}, SOLBAG \textit{(location-based WebXR AR)}}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Advanced software engineering, mathematics, and physics applied to real-time simulation. Extensive C\texttt{++} and low-level coursework, including building 3D graphics engines from scratch and writing a custom compiler targeting assembly.}
+        \resumeItem{Thesis: \textbf{Vivarium Engine} --- a custom C\texttt{++} 3D engine with a live Nvidia Omniverse connector. Presented at \textbf{Nvidia GTC 2021}.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\end{document}

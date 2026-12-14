@@ -1,0 +1,196 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Senior Unity Engineer $|$ VR \& Client Platform Infrastructure $|$ Architecture, Frameworks \& Tooling} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Senior Unity engineer with 7+ years in Unity and C\#, focused on architecture --- including leading the engineering team on Heaven Crawler (winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 and showcased at Gamescom) and presenting custom VR engine architecture at Nvidia GTC 2021. I build generic, reusable client-platform infrastructure, with hands-on VR experience (Apple Vision Pro build, Meta Quest, custom C++ VR engine), client-server integrations, and AI coding tooling. Open to early-stage startup environments.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Owned and refactored the architecture of a large-scale Unity project as it grew, building reusable systems and the content/editor tooling the whole team depended on --- infrastructure others built on, not one-off features.}
+        \resumeItem{Made pragmatic architectural calls, profiled and optimized on-device performance, and set the technical standard. Grand Prize, Supernova Game Devs Challenge 2025 (unanimous); showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Senior Unity \& AI Engineer}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built and shipped a VR experience on Apple Vision Pro (visionOS) with spatial UI, plus live client-server integrations against defined APIs --- connecting the client to the server per spec and reflecting server-owned state and behavior on the device.}
+        \resumeItem{Built production AI systems and AI-assisted developer tools, and I use AI coding assistants (Claude Code, GitHub Copilot) daily, with the pipelines and validation that keep their output reliable.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Built a game's entire technical foundation from scratch and drove it to release --- exactly the high-ownership, ambiguity-tolerant, build-from-zero mindset an early-stage startup needs.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught and mentored developers in Unity and clean architecture --- part of a genuine, long-standing interest in learning and education, and strong practice communicating with a diverse group.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Vivarium Engine} $|$ \emph{C++, OpenGL, VR, Client-Server Networking, Editor Tools} $|$ Solo Developer}{2020 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Built a full, reusable 3D engine and framework from scratch --- VR support, a deferred rendering pipeline, editor tools for content creators (gizmos, NavMesh baker, camera animator), and a real-time client-server layer syncing shared scene state across clients. The clearest proof I build generic, reusable infrastructure, not one-off features. Presented at Nvidia GTC 2021.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mental Chat AI} $|$ \emph{Unity, C\#, visionOS (Apple Vision Pro), Client-Server} $|$ Lead Programmer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Shipped a VR/spatial build on Apple Vision Pro alongside iOS and Android, with a live client-server integration reflecting remote, server-owned state on the device in real time.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Architecture, Editor Tooling, URP} $|$ Lead Programmer \& Co-Director}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Award-winning game (Grand Prize, Supernova Devs Challenge 2025; Gamescom). Architected and repeatedly refactored a large Unity codebase and built the custom editor tooling that let content creators and designers work smoothly on the platform.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{SOLBAG} $|$ \emph{WebXR, WebGL, React, Niantic 8th Wall} $|$ Lead Programmer}{2023}
+          \resumeItemListStart
+            \resumeItem{A browser-based (WebGL/WebXR) AR experience --- comfortable targeting additional client platforms like the web beyond native builds.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{More:} Docs Slayer \& Biogame AI \textit{(AI tooling / LLM pipelines)}, Cyberdogz \textit{(client-server multiplayer)}, Mecha K.O. \textit{(shaders)}, Ramen Abyss, Chrimp Desktop Pet}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Unity \& VR}{: Unity, C\# (advanced), Application Architecture, Large-scale Refactoring, Reusable Frameworks \& Infrastructure, Editor Tooling, Performance Optimization, VR/XR (Apple Vision Pro / visionOS, Meta Quest), WebGL} \\
+     \textbf{Client-Server}{: Client-Server Architecture, API \& Data Contracts, On-device Services, Real-time Networking (Photon), Backend Integration} \\
+     \textbf{AI Tooling}{: AI Coding Assistants (Claude Code, GitHub Copilot), AI Pipelines \& Output Validation, LLM Integration (LangGraph, Claude API)} \\
+     \textbf{Also}{: C++, Python, JavaScript / TypeScript, React, Three.js, Git / GitHub, Docker} \\
+    }}
+ \end{itemize}
+
+\end{document}

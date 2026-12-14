@@ -1,0 +1,188 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Technical Game Designer $|$ Game Design + Engineering $|$ Unity \& C\# $|$ Systems \& Simulation} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{A hybrid game designer and engineer with 7+ years in Unity and C\#. I co-directed and led the engineering team on Heaven Crawler --- winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 and showcased at Gamescom --- which means I design systems \emph{and} build them: paper-prototyping, in-engine prototyping, writing feature specs, and implementing clean, extensible C\#. I'm drawn to systems-driven and simulation games with strong setting and story, and I've built both emergent simulation systems and the deeper engine-level tech underneath them. Based in Mexico, I work remotely with a low ego and a passion for polished player experiences.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director (Design + Engineering)}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Sat at the design/engineering seam for \textit{Heaven Crawler} (roguelite) and \textit{Mecha K.O.} (action boxing): co-directed creative vision while leading programming --- designing gameplay loops, AI, narrative systems, upgrading mechanics, and implementing clean production C\#.}
+        \resumeItem{Provided technical mentorship and guidance to team developers, worked side by side with artists/designers on feature integration, and ran Agile sprints. Winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 (Heaven Crawler) and showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and spent 6 years designing and solo-developing \textit{Heaven Crawler} in Unity, architecting core systems and RPG progression from scratch; later partnered with Carbon Machina Studio to continue development, transitioning to lead the expanded team as Tech Lead and Co-Director.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Game \& Simulation Engineer}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Shipped Unity titles on iOS and Android and built emergent simulation systems (modeling cell behavior, growth, and progression) --- directly relevant to making a simulated world feel alive rather than static.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught game design and rapid prototyping in Unity --- running design processes, critiquing systems, and communicating technical and design ideas clearly to a mixed audience.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Systems Design, Proc. Gen, Behavior Trees} $|$ Co-Director \& Lead Programmer}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Shipped, award-winning, systems-driven game (Grand Prize, Supernova Devs Challenge 2025; Gamescom). Designed and implemented interlocking systems --- modular builds and gear, emergent enemy behavior, procedural generation, and a roguelite meta-progression loop --- inside a strong setting and story.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vivarium Engine} $|$ \emph{C++, OpenGL, PhysX, Simulation, Tools} $|$ Solo Engine Developer}{2020 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Built a custom simulation-capable engine and its editor tools from scratch (real-time physics, multi-client sync, GTC 2021) --- I understand the deeper engine-level systems that a game's design and tooling ultimately sit on.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Chrimp Desktop Pet} $|$ \emph{Unity, C\#, AI, IK} $|$ Solo Designer \& Developer}{2026}
+          \resumeItemListStart
+            \resumeItem{Designed and built a delightfully simple, critter-filled game: little creatures with their own AI behaviors and five bite-sized minigames --- accessible, charming, and easy to pick up (a sensibility close to your ``simple, whimsical woodland'' goal).}
+          \resumeItemListEnd
+
+      \item \small{\textbf{Other Games:} Ramen Abyss \textit{(co-op sim-ish roguelike)}, Slug Slayer \textit{(Boids/flocking AI)}, Mecha K.O., Cyberdogz \textit{(multiplayer)}, American Trail, Mental Chat AI \textit{(shipped iOS/Android)} \quad \textbf{Systems \& AI:} Biogame AI \textit{(multi-agent simulation)}, Doppelbio, Minicule}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Design}{: Systems \& Simulation Design, Paper \& In-Engine Prototyping, Feature Specs, Meta-Progression, Narrative/Setting-driven Design, Design Documentation, Prioritization \& Scope Cutting} \\
+     \textbf{Engineering}{: Exceptional C\#, Unity, Clean \& Extensible Architecture, Gameplay Systems, Editor Tooling, Engine-level Systems, C++, Performance Optimization} \\
+     \textbf{Collaboration}{: Cross-team work with Art \& Engineering, Art/SFX Integration, Clear Technical \& Non-technical Communication, Agile, Independent \& Low-ego} \\
+     \textbf{Tools}{: Unity, Git / GitHub, GitHub Copilot, FMOD, Photon} \\
+    }}
+ \end{itemize}
+
+\end{document}

@@ -1,0 +1,62 @@
+%-------------------------
+% Cover Letter --- Booz Allen Hamilton, Unity 3D Engineer SENIOR (R0239134)
+% Distinct from boozallen_cover.tex (Unity Developer, R0242967).
+% Matches the resume template styling.
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{fontawesome5}
+\usepackage{parskip}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\setlength{\parskip}{8pt}
+
+\begin{document}
+\pagestyle{empty}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Senior Unity 3D Engineer $|$ Cloud Deployment, Geospatial \& AI Integration $|$ Unity, C\#, Python \& GCP} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+\end{center}
+
+\vspace{6pt}
+
+Dear Booz Allen Hamilton Team,
+
+Most important thing first: the clearest way to know me is to see the work --- \href{https://mickordaz.github.io/Portfolio/}{\underline{mickordaz.github.io/Portfolio}}. It's full of real systems I've designed and shipped, and it shows how I build far better than a page of text can. If you only have time for one thing, please start there.
+
+The thing I find most interesting about this role is where it sits: Unity 3D as the interface for data-rich, AI-integrated work serving government and military decision-makers. That's a genuinely interesting problem --- taking unstructured data, connecting it to the right external services, and building a real-time 3D environment that makes that data legible, actionable, and useful. I've built that exact kind of system, and I'd be glad to bring it to this space.
+
+\textbf{Biogame AI} is the most direct proof. It's a full production platform I designed and deployed entirely on my own: a real-time 3D virtual lab (Three.js) where AI agents operate at research stations and run live queries across eight external databases --- PubMed, ClinicalTrials.gov, UniProt, FDA FAERS, OpenAlex, and others --- then synthesize those results into structured knowledge graphs (Neo4j) and vector stores (ChromaDB). The backend is Python/FastAPI orchestrating a multi-agent LangGraph pipeline, containerized with Docker and deployed on Google Cloud Run. Scientists interact with the 3D environment while all of that happens live underneath. That's cloud deployment, external service integration, AI-driven data analysis, and real-time 3D visualization working together in one shipped product.
+
+For the geospatial and location-based side: I built \textbf{SOLBAG}, a location-based AR platform that uses GPS coordinates and geospatial processing to let users find and claim digital tokens in the real world via WebXR on mobile. And \textbf{Propermax} is a live real estate platform with interactive 3D Mapbox map views, satellite overlays, geospatial routing, and an AI agent that lets users query and filter properties using natural language. Neither is a toy --- both are live.
+
+My AI work is LLM and agent-centric rather than classical ML models, which I'd be honest about. But I build production AI systems that process data, extract relationships, and surface insights in real time for real users --- and I communicate all of that clearly. I was a game development professor and spoke at Jalisco Talent Land 2023, so translating complex technical systems to non-technical stakeholders is something I've done in front of thousands of people.
+
+Thank you for reading. My work is at \href{https://mickordaz.github.io/Portfolio/}{\underline{mickordaz.github.io/Portfolio}} whenever you'd like a look --- I'd love the chance to talk.
+
+\vspace{10pt}
+
+Warmly, \\
+Juan Miguel Cerda Ordaz (Mick Ordaz) \\
+\href{mailto:mickordaz@gmail.com}{\underline{mickordaz@gmail.com}} $\cdot$ (+52) 452 179 5154
+
+\end{document}

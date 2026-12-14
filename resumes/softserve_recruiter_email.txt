@@ -1,0 +1,36 @@
+To: jwrob@softserveinc.com
+Subject: Senior Omniverse Engineer — Juan Miguel Cerda Ordaz (built a custom Omniverse connector, GTC 2021)
+
+Hi Joanna,
+
+I'm applying for the Senior Omniverse Engineer role, and I wanted to reach out
+directly because I have something few candidates will: genuine, hands-on NVIDIA
+Omniverse experience.
+
+I designed and built a custom Omniverse connector — one of the first independent
+integrations while the platform was still early — that let multiple clients edit,
+manipulate, and simulate the same USD-based 3D scene in real time, with shared
+PhysX state (essentially a real-time collaboration / digital-twin foundation). It
+was invited to Nvidia GTC 2021 and featured on the Nvidia developer blog. It ran
+on a full C++ 3D engine I wrote from scratch, with a deferred PBR renderer and
+GLSL shaders.
+
+Beyond Omniverse, I work across Python, C#, C++, and JavaScript/React, and I build
+real-time 3D, simulation, and production GenAI / multi-agent systems — so the
+3D + simulation + AI intersection your teams work in feels like home. I've led
+engineering teams, run code reviews, and presented technical work at a major
+conference.
+
+The quickest way to see it is my portfolio, which includes the engine and the
+Omniverse connector: https://mickordaz.github.io/Portfolio/. My CV is attached.
+
+One honest note: I'm based in Mexico. I'm flexible across European working hours
+and open to relocating if that helps — I didn't want the location to be a surprise.
+
+Thanks so much for your time, Joanna. I'd love the chance to talk.
+
+Best regards,
+Juan Miguel Cerda Ordaz (Mick Ordaz)
+mickordaz@gmail.com · (+52) 452 179 5154
+LinkedIn: linkedin.com/in/juan-miguel-cerda-ordaz
+Portfolio: https://mickordaz.github.io/Portfolio/

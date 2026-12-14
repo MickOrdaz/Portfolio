@@ -1,0 +1,195 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Unity Developer, AI $|$ Unity \& C\# $|$ AI Integration, Tooling, UI \& Gameplay} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Unity developer with 7+ years building gameplay systems, complex UI, and tools --- including leading the engineering team on Heaven Crawler (winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 and showcased at Gamescom). I bring rare R\&D depth: designing and shipping production AI/LLM agent pipelines (LangGraph, Gemini/Claude APIs) and AI-assisted developer tools (Docs Slayer). I specialize in OOP/SOLID architecture, custom editor tooling, and mobile optimization, and I weave AI automation into game-dev workflows.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Senior Unity \& AI Engineer}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built production AI/LLM systems and pipelines --- multi-agent platforms (LangGraph, Claude API), AI content and automation workflows, and AI-assisted developer tools --- exactly the ``integrate LLM/AI into game-dev pipelines'' and ``AI-assisted tooling'' work this role centers on.}
+        \resumeItem{Shipped Unity apps on iOS and Android with Firebase, client-server integration, and CPU/GPU/RAM optimization for a wide device range.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Built C\# gameplay and complex, animated in-game UI for Heaven Crawler on a clean, extensible architecture (OOP / SOLID / design patterns), with custom editor tooling and mobile performance work --- continuously refactoring a large, long-lived codebase.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Designed and built maintainable, extensible game systems from scratch in Unity/C\#, and rewrote and evolved mechanics repeatedly across years of iteration.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught Unity gameplay programming with a focus on OOP, SOLID, and clean, extensible design patterns.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Docs Slayer} $|$ \emph{AI-assisted dev tool, Gemini AI, React, TypeScript} $|$ Solo Founder}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{An AI developer tool that connects to a codebase, deep-scans it with an LLM, and generates living documentation, with a human diff-review workflow --- direct proof of building AI-assisted tooling that accelerates development (close to the AI-assisted editor extensions this role values).}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Biogame AI} $|$ \emph{LangGraph, Claude API, Python, FastAPI, Neo4j} $|$ Sole Architect}{2024 -- 2025}
+          \resumeItemListStart
+            \resumeItem{Production multi-agent LLM platform with 12+ tool modules, live integrations, and AI-driven automation --- experience integrating LLM/AI solutions into real, shipped pipelines end to end.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Unity UI, Animation, URP} $|$ Lead Programmer \& Co-Director}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Award-winning game (Grand Prize, Supernova Devs Challenge 2025; Gamescom). Built a complex, heavily-animated in-game UI (windows, inventory, HUD, shop, upgrade screens) with responsive feedback, custom transitions, and performance-minded rendering.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mecha K.O.} $|$ \emph{Unity, C\#, URP, Shader Graph, HLSL} $|$ Lead Gameplay Programmer}{2024}
+          \resumeItemListStart
+            \resumeItem{Custom URP shaders (Shader Graph / HLSL), VFX, and a mobile Android port --- comfortable in Unity's rendering and shader tooling.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{More:} Mental Chat AI \textit{(shipped iOS/Android, client-server, Firebase)}, Doppelbio \& Minicule \textit{(AI/LLM platforms)}, Exact Agent \textit{(AI agents)}, Ramen Abyss, Chrimp Desktop Pet}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Unity \& C\#}{: Unity (2D \& 3D), C\# (advanced), Unity UI, Animator, DOTween, UniTask, Addressables, Shader Graph / HLSL, Engine Internals \& Editor Tooling, UI \& Mobile Optimization (Canvas redraw, batching, atlases, CPU/GPU/RAM), Legacy Code} \\
+     \textbf{Applied AI}{: LLM Integration (LangGraph, Claude API, Gemini), Multi-Agent Systems, AI-assisted Tools \& Editor Extensions, AI Content \& Automation Pipelines, Claude Code, GitHub Copilot} \\
+     \textbf{Architecture}{: OOP, SOLID, Design Patterns, Clean \& Extensible Systems, Client-Server, Async/await} \\
+     \textbf{Also}{: Python, JavaScript, TypeScript, React, Firebase, Git / GitHub, Docker} \\
+    }}
+ \end{itemize}
+
+\end{document}

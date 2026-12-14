@@ -1,0 +1,214 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Senior Game Developer $|$ Unity \& C\# $|$ Gameplay, Gamefeel \& Client Architecture} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Game Development Engineer with 7+ years building games in Unity and C\#, from solo indie development to co-directing and leading the engineering team on Heaven Crawler (unanimous Grand Prize at the Supernova Devs Challenge 2025; Gamescom). Featured developer at Nvidia GTC 2021 for custom C++ engine architecture. Deep experience across core gameplay systems, UI frameworks, procedural/IK animation, behavior tree AI, custom shaders (GLSL/HLSL, ShaderGraph), and mobile performance profiling. Experienced managing code reviews, establishing clean standards, and maintaining complex codebases as they scale.}
+\vspace{-4pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Led the engineering team as Tech Lead and Main Programmer for \textit{Heaven Crawler} (roguelite) and \textit{Mecha K.O.} (action boxing); architected core gameplay systems, enemy behavior tree AI, game rules/state machines, complex UI, and custom editor tools.}
+        \resumeItem{Provided technical mentorship and guidance to team developers, ran code reviews, established clean coding standards, and optimized performance/memory across PC and mobile targets (using Unity Profiler and Frame Debugger).}
+        \resumeItem{Co-directed creative vision; managed release builds and resolved workflow roadblocks. Winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 (Heaven Crawler) and showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and spent 6 years solo-developing \textit{Heaven Crawler} in Unity, architecting every core system from scratch; later partnered with Carbon Machina Studio to continue development of the game, transitioning to lead the expanded engineering team as Tech Lead and Co-Director.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Unity Engineer --- Mobile \& Live}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Developed Mental Chat AI (Unity) on mobile and visionOS: built real-time facial animation and lip-sync systems, optimizing rendering for battery and thermal constraints, and wired up real-time client-server API integrations.}
+        \resumeItem{Delivered a separate Apple Vision Pro (visionOS) build and full-stack web and AI systems (React/Python/FastAPI) --- comfortable moving across stacks and getting up to speed quickly inside unfamiliar, existing codebases.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught rapid prototyping and gameplay fundamentals in Unity, mentoring students from idea to playable build while instilling clean, maintainable C\#, OOP, and design patterns --- constant practice at communicating clearly and mentoring developers at every level.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Unity UI, Behavior Trees, Proc. Gen, IK, URP} $|$ Lead Programmer \& Co-Director}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Award-winning action-adventure roguelite. Grand Prize, Supernova Devs Challenge 2025 (unanimous); Gamescom \& Latin American Game Showcase. Solo-developed 6 years, then co-led a full production team on a large Unity codebase toward commercial release.}
+            \resumeItem{Architected core gameplay systems, including enemy AI (Behavior Trees), multi-phase boss state machines, reactive elemental combat (fire, ice, electricity, corrosion), and procedural dungeon generation.}
+            \resumeItem{Engineered a procedural/IK animation rig for complex creatures, custom editor tooling for content creation, a modular gear system, and a custom multi-layered UI framework (inventory, shop, HUD).}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mecha K.O.} $|$ \emph{Unity, C\#, URP, ShaderGraph, HLSL, Proc. Animation, Android} $|$ Lead Gameplay Programmer}{2024}
+          \resumeItemListStart
+            \resumeItem{Built the toon-shaded (cel shading) rendering pipeline in URP with custom HLSL / Shader Graph shaders, a real-time structural destruction system where the visible damage \textit{is} the health system, procedural character animation, and the cross-platform Android port --- solo.}
+            \resumeItem{Real-time 3D action boxing with a narrative layer (branching dialogue and multiple-choice conversations between fights); tuned combat feel and mobile performance throughout.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mental Chat AI} $|$ \emph{Unity, C\#, iOS, Android, visionOS, Live Ops} $|$ Lead Programmer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Built interactive 3D avatars with real-time facial animation and lip-sync, optimizing mobile rendering and memory usage for smooth client-side performance.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Ramen Abyss} $|$ \emph{Unity 6, C\#, Multiplayer, Procedural Animation} $|$ Solo Developer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Top-down local co-op roguelike targeting Steam, Android, and iOS, with wobbly physics and procedurally animated limbs. Doubles as an educational series --- I author tutorials teaching other developers how to build clean, modular gameplay systems.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Chrimp Desktop Pet} $|$ \emph{Unity, C\#, Win32 API, URP, Unity Behavior, IK} $|$ Solo Developer}{2026}
+          \resumeItemListStart
+            \resumeItem{A desktop companion game built on a transparent, always-on-top, click-through Win32 overlay, with five minigames each driven by its own AI (tower defense, football, hot potato, balloon keep-up, audio-reactive dance), a full IK rig, and a rarity-based collection system. Coming to Steam.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vivarium Engine} $|$ \emph{C++, OpenGL, GLSL, PhysX, Nvidia Omniverse} $|$ Solo Developer}{2020 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Custom C++ 3D engine with deferred PBR rendering and GLSL shaders, PhysX, VR support, a NavMesh baker, and built-in editor tools (gizmos, camera animator), plus a live Nvidia Omniverse connector. Invited to present at Nvidia GTC 2021 and featured on the Nvidia developer blog.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{Other Unity Projects:} Cyberdogz \textit{(online multiplayer, Photon)}, American Trail, Slug Slayer \textit{(Boids AI)}, Skate \& Slash \textit{(rapid prototype)}, SOLBAG \textit{(WebXR) } \quad \textbf{Other:} Biogame AI, Doppelbio, Minicule \textit{(live)}, Docs Slayer, Propermax \textit{(live)}, Exact Agent \textit{(live)}}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+\vspace{-6pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C\#, C++, GLSL/HLSL, Python, JavaScript, TypeScript} \\
+     \textbf{Platforms}{: iOS, Android, PC (Steam), VR/XR (visionOS, Apple Vision Pro)} \\
+     \textbf{Engines \& Tools}{: Unity, URP, Shader Graph, Cinemachine, Animation Rigging, Unreal Engine, Git, Unity Profiler, Frame Debugger, Memory Profiler, Xcode Instruments, Photon, FMOD} \\
+     \textbf{Specialties}{: Gameplay Programming, Unity UI, Enemy AI \& Behavior Trees, Procedural Generation \& Animation, Shaders \& Rendering, Mobile Performance \& Memory Optimization, OOP \& Design Patterns, Clean Architecture, Code Review \& Mentoring, Agile/Scrum, Live Ops} \\
+    }}
+ \end{itemize}
+
+\end{document}

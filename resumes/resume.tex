@@ -1,0 +1,214 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{0.6in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Juan Miguel Cerda Ordaz} \\ \vspace{2pt}
+    {\small Game Development Engineer $|$ Unity Specialist $|$ Technical Lead $|$ Co-Director} \\ \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faPhone\ (+52) 452 179 5154 ~
+    \href{mailto:mickordaz@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{mickordaz@gmail.com}} ~
+    \href{https://linkedin.com/in/juan-miguel-cerda-ordaz}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/juan-miguel-cerda-ordaz}} ~
+    \href{https://github.com/mickordaz}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/mickordaz}} ~
+    \href{https://mickordaz.github.io/Portfolio/}{\raisebox{-0.2\height}\faGlobe\ \underline{mickordaz.github.io/Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\vspace{2pt}
+\small{Game Development Engineer with 7+ years building games in Unity, from solo indie work to leading full engineering teams. Co-directed and led development on Heaven Crawler, winner of the Grand Prize at Supernova Devs Challenge 2025 and showcased at Gamescom. Deep hands-on experience across Unity's gameplay, AI, UI, animation, physics, audio, VFX, and performance toolset. Background also includes C++ engine development, Full-stack development, XR/visionOS, and real-time biomedical AI systems. Comfortable running teams, shipping builds, and keeping a codebase clean as a project scales.}
+\vspace{-4pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad de Artes Digitales}{2018 -- 2021}
+      {B.S. in Game Development Engineering}{Guadalajara, Mexico}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Founder, Developer \& Tech Lead}{2019 -- 2026}
+      {Critical Slash --- Independent Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Founded the studio and spent 6 years solo-developing \textit{Heaven Crawler} in Unity, architecting every core system from scratch; later partnered with Carbon Machina Studio to continue development of the game, transitioning to lead the expanded engineering team as Tech Lead and Co-Director.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Programmer \& Co-Director}{2021 -- 2026}
+      {Carbon Machina Studio}{Mexico}
+      \resumeItemListStart
+        \resumeItem{Led the engineering team as Tech Lead and Main Programmer for \textit{Heaven Crawler} (roguelite) and \textit{Mecha K.O.} (action boxing); architected core gameplay systems, enemy behavior tree AI, game rules/state machines, complex UI, and custom editor tools.}
+        \resumeItem{Provided technical mentorship and guidance to team developers, ran code reviews, established clean coding standards, and optimized performance/memory across PC and mobile targets (using Unity Profiler and Frame Debugger).}
+        \resumeItem{Co-directed creative vision; managed release builds and resolved workflow roadblocks. Winner of the unanimous Grand Prize at Supernova Devs Challenge 2025 (Heaven Crawler) and showcased at Gamescom.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Professor of Video Game Prototyping}{2022 -- 2023}
+      {Universidad de Artes Digitales}{Guadalajara, Mexico}
+      \resumeItemListStart
+        \resumeItem{Taught rapid prototyping and gameplay fundamentals in Unity, helping students go from idea to playable build while learning to write clean, maintainable C\# and apply OOP and design patterns.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mobile \& Medical AI Engineer}{2022 -- 2026}
+      {Bowhead Health \& Good Place Games O\"{U}}{Remote}
+      \resumeItemListStart
+        \resumeItem{Developed Mental Chat AI (Unity) on mobile and visionOS: built real-time facial animation and lip-sync systems, optimizing rendering for battery and thermal constraints, and wired up real-time client-server API integrations.}
+        \resumeItem{Built a multi-agent AI system for biomedical research with a real-time 3D Virtual Lab (React/Python/FastAPI), including simulations that model cell behavior, growth patterns, and cancer progression.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Heaven Crawler} $|$ \emph{Unity, C\#, Behavior Trees, Procedural Gen, Inverse Kinematics, URP} $|$ Lead Programmer \& Co-Director}{2019 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Action-adventure roguelite dungeon crawler. Grand Prize, Supernova Devs Challenge 2025 (unanimous); Most Anticipated Game Nominee, Game Effect Awards 2025; Official Indie Showcase, Mexican Entertainment System 2025--2026; Gamescom \& Latin American Game Showcase. Solo-developed 6 years, then co-led a full production team to commercial release. Active public Steam demo with organic traction from streamers, content creators, and game press.}
+            \resumeItem{Built the enemy AI using Behavior Trees, giving each creature distinct attack patterns and movement states; designed multi-phase Colossal Boss encounters with their own state machines and cinematic transitions; implemented a reactive elemental combat system (fire, ice, electricity, corrosion) that drives dynamic environmental interactions.}
+            \resumeItem{Procedurally generated dungeon layouts across biomes, each with unique room logic, traps, and challenge structures; built a full IK character animation rig; engineered a modular gear system (mix-and-match arms, masks, skills, relics) and the roguelite meta-progression loop (soul carry, lobby upgrades, research unlocks).}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mecha K.O.} $|$ \emph{Unity, C\#, URP, Toon Shading, Procedural Animation, Cross-Platform} $|$ Lead Gameplay Programmer}{2024}
+          \resumeItemListStart
+            \resumeItem{Narrative-driven 3D action boxing game blending visceral real-time combat with story: a branching campaign with dialogue trees and multiple-choice conversations between fights, giving the fighting game a visual-novel-style narrative layer.}
+            \resumeItem{Mechanical arms physically break apart mid-combat --- each arm has 3 structural segments that crack and detach under damage, and the real-time destructibility you see \textit{is} the health system. Built the toon-shaded (cel shading) rendering pipeline in URP, procedural character animation, the structural destruction system, the between-round repair/upgrade loop, the physics-driven combat model, and the cross-platform Android port solo.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mental Chat AI} $|$ \emph{Unity, C\#, iOS, Android, visionOS, AI Chat API} $|$ Lead Programmer}{2025 -- 2026}
+          \resumeItemListStart
+            \resumeItem{Built interactive 3D avatars with real-time facial animation, lip-sync, and spatial UI on Apple Vision Pro, optimizing rendering and memory usage for smooth client-side performance.}
+            \resumeItem{Built a TikTok Live integration where the AI reads live viewer comments in real time, generates contextual responses, and triggers unique avatar animations and reactions based on viewer gifts and events.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Chrimp Desktop Pet} $|$ \emph{Unity, C\#, Win32 API, URP, Unity Behavior, Inverse Kinematics} $|$ Solo Developer}{2026}
+          \resumeItemListStart
+            \resumeItem{A desktop pet that lives on top of your screen, transparent, always-on-top, click-through when you're working, built using the Win32 API. Has five minigames each with its own AI: Tower Defense, Football Match, Hot Potato Bomb, Balloon Keep-Up, and Radio Dance (reacts to your music's audio spectrum in real time). Full IK animation rig and a rarity-based species collection system. Coming to Steam.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Biogame AI} $|$ \emph{React, Three.js, Python, FastAPI, LangGraph, Neo4j, ChromaDB, Docker} $|$ Sole Architect}{2024 -- 2025}
+          \resumeItemListStart
+            \resumeItem{Multi-agent AI bioinformatics SaaS with an isometric 3D virtual lab in Three.js. Built end-to-end: LangGraph orchestration, 12+ biomedical tool modules, live database integrations (PubMed, ClinicalTrials.gov, UniProt), Neo4j knowledge graph, Stripe billing, deployed on Google Cloud Run.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vivarium Engine} $|$ \emph{C++, OpenGL, DirectX, Nvidia Omniverse API, PhysX} $|$ Solo Developer}{2020 -- 2021}
+          \resumeItemListStart
+            \resumeItem{Custom C++ 3D engine with deferred PBR rendering, PhysX, VR support, NavMesh baking, and a live Nvidia Omniverse connector built while the platform was still in early development --- one of the first independent integrations. Invited to present at Nvidia GTC 2021 and featured on the Nvidia developer blog.}
+          \resumeItemListEnd
+
+      \item \small{\textbf{Other Unity Projects:} Ramen Abyss \textit{(targeting Android/iOS)}, American Trail, Cyberdogz \textit{(Photon Networking)}, Slug Slayer, Skate \& Slash \quad \textbf{Other:} Docs Slayer \textit{(live ops)}, Doppelbio, Minicule \textit{(live ops)}, Propermax \textit{(live ops)}, Exact Agent \textit{(live ops)}, SOLBAG}
+      \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C\#, C++, Python, JavaScript, TypeScript, HTML5, CSS3} \\
+     \textbf{Platforms}{: iOS, Android, PC (Steam), VR/XR (visionOS, Apple Vision Pro)} \\
+     \textbf{Engines \& Tools}{: Unity, Unreal Engine, React, Three.js, FastAPI, Node.js, Docker, Git, Unity Profiler, Xcode Instruments, Photon, FMOD} \\
+     \textbf{Specialties}{: Core Gameplay Engineering, Enemy AI \& Behavior Trees, Procedural Generation, Inverse Kinematics, Gamefeel \& Polish, OOP \& Design Patterns, Mobile Performance Optimization, Agile/Scrum} \\
+    }}
+ \end{itemize}
+
+\end{document}
