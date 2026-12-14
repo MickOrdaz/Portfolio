@@ -38,6 +38,8 @@ const ICONS = {
   arrow: '<path d="M7 7h10v10M7 17 17 7"/>',
   down: '<path d="M12 5v14M19 12l-7 7-7-7"/>',
   download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',
+  copy: '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
+  check: '<path d="M20 6 9 17l-5-5"/>',
   mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
   play: '<path d="M6 4l14 8-14 8z" fill="currentColor"/>',
   left: '<path d="M19 12H5M12 19l-7-7 7-7"/>',
@@ -77,6 +79,11 @@ function cueOf(p) {
 const cueIcon = k => k === 'eye' ? icon('eye', 18) : brand(k, 18);
 const icon = (name, size = 20) => `<svg class="i" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">${ICONS[name]}</svg>`;
 
+// Grid tiles get a metal outline: gold for the headline work, silver for the next tier, plain for the rest.
+const GOLD = ['heaven-crawler', 'web-plaza', 'bird-slasher', 'release-the-slimes', 'vivarium-engine', 'doppelbio', 'propermax', 'exact-agent'];
+const SILVER = ['downbound', 'chrimp', 'ramen-abyss', 'mecha-ko', 'cyberdogz', 'biogame', 'minicule'];
+const tierOf = slug => GOLD.includes(slug) ? ' tier-gold' : SILVER.includes(slug) ? ' tier-silver' : '';
+
 /* ---------- shared fragments ---------- */
 const GTAG = `  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-EW66NW4PR6"></script>
@@ -98,7 +105,7 @@ ${GTAG}
   <meta name="description" content="${esc(description)}" />
   <meta name="author" content="${esc(site.legalName)}" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#f5f3ec" />
+  <meta name="theme-color" content="#16181b" />
   <link rel="canonical" href="${canonical}" />
   <meta property="og:type" content="${type}" />
   <meta property="og:url" content="${canonical}" />
@@ -110,8 +117,9 @@ ${GTAG}
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${image}" />
-  <link rel="icon" type="image/png" href="${r}assets/sprites/brand-mark.png" />
-  <link rel="apple-touch-icon" href="${r}assets/sprites/brand-mark.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="${r}assets/media/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="${r}assets/media/favicon-512.png" />
+  <link rel="apple-touch-icon" href="${r}assets/media/favicon-180.png" />
   <link rel="preload" href="${r}assets/fonts/Blazma-Regular.ttf" as="font" type="font/ttf" crossorigin />
   <link rel="stylesheet" href="${r}assets/css/site.css" />
   <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
@@ -123,7 +131,7 @@ function header(r, home) {
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="logo" href="${r || './'}" aria-label="Mick Ordaz, home"><img src="${r}assets/sprites/brand-mark.png" alt="" width="36" height="36" /><span>MICK <b>ORDAZ</b></span></a>
+    <a class="logo" href="${r || './'}" aria-label="Mick Ordaz, home"><span>MICK <b>ORDAZ</b></span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav id="nav" aria-label="Main">
       <a href="${h}#work">Work</a><a href="${h}#skills">Skills</a><a href="${h}#experience">Experience</a><a href="${h}#about">About</a><a href="${h}#contact">Contact</a>
@@ -134,27 +142,35 @@ function header(r, home) {
 }
 
 function footer(r) {
+  const tiles = [
+    ['linkedin', 'LinkedIn', 'Say hello', site.linkedin, 'social-blue'],
+    ['github', 'GitHub', 'Code & experiments', site.github, 'social-paper'],
+    ['instagram', 'Instagram', 'Dev tips & clips', site.instagram, 'social-pink'],
+    ['studio', 'Critical Slash', 'Play my games', site.studio, 'social-cyan'],
+  ];
   return `<footer class="site-footer" id="contact">
   <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <span class="eyebrow eyebrow-light">GET IN TOUCH</span>
-        <h2>${esc(contact.title[0])}<br /><em>${esc(contact.title[1])}</em></h2>
-        <p>${esc(contact.text)}</p>
-        <div class="foot-actions">
-          <a class="button button-green" href="mailto:${site.email}">${icon('mail', 20)} ${site.email}</a>
-          <a class="button button-blue" href="${r}${site.cv}" target="_blank" rel="noopener">${icon('download', 20)} Download CV</a>
-        </div>
-        <ul class="foot-links" aria-label="Elsewhere">
-          <li><a href="${site.linkedin}" target="_blank" rel="noopener">${icon('linkedin', 18)} LinkedIn</a></li>
-          <li><a href="${site.github}" target="_blank" rel="noopener">${icon('github', 18)} GitHub</a></li>
-          <li><a href="${site.instagram}" target="_blank" rel="noopener">${icon('instagram', 18)} Instagram</a></li>
-          <li><a href="${site.studio}" target="_blank" rel="noopener"><img src="${r}assets/sprites/brand-mark.png" alt="" width="18" height="18" /> Critical Slash studio</a></li>
-        </ul>
-      </div>
-      <div class="foot-sprite" aria-hidden="true"><span class="sprite sprite-run"></span></div>
+    <div class="eyebrow eyebrow-light"><i class="dot"></i> KEEP IN TOUCH / LET’S MAKE SOMETHING</div>
+    <div class="connect-heading">
+      <div class="connect-copy"><h2>Good things<br />start with <em>hello.</em></h2><p>Games, prototypes and the odd weird experiment. If you’re hiring or have a project in mind, I’d love to hear from you.</p></div>
+      <div class="connect-guide" aria-hidden="true"><span class="guide-bubble">Hiring? Freelance? Let’s talk!</span><span class="guide-avatar"><span class="sprite sprite-idle"></span></span></div>
+      <a class="connect-photo acrylic" href="${r}#about" aria-label="About me">
+        <span class="connect-photo-top"><span class="connect-photo-player">${icon('disc', 14)} Player 01</span></span>
+        <span class="connect-photo-frame"><video src="${r}images/Mick/mick_01.mp4" poster="${r}${check('assets/media/Mick/mick_01.mp4.poster.webp')}" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></span>
+        <span class="connect-photo-bottom"><span class="connect-photo-info"><strong>Mick</strong><span>I make games.</span></span><span class="about-me-chip">About me ${icon('arrow', 14)}</span></span>
+      </a>
     </div>
-    <div class="foot-bottom"><span>© 2026 ${esc(site.legalName)}</span><span>Made with obsession</span></div>
+    <div class="work-cta acrylic">
+      <div><span class="eyebrow">OPEN TO WORK, FREELANCE &amp; COLLABS</span><h3>${esc(contact.title[0])}<br /><em>${esc(contact.title[1])}</em></h3><p>${esc(contact.text)}</p></div>
+      <div class="work-cta-actions">
+        <a class="button button-blue" href="${site.linkedin}" target="_blank" rel="noopener">${icon('linkedin', 18)} Reach out on LinkedIn ${icon('arrow', 18)}</a>
+        <div class="email-row"><a class="button button-dark" href="mailto:${site.email}">${site.email} ${icon('mail', 18)}</a><button type="button" class="copy-button" data-copy="${site.email}" aria-label="Copy email address" title="Copy email">${icon('copy', 20)}<span class="copy-label" role="status"></span></button></div>
+        <a class="button button-outline" href="${r}${site.cv}" target="_blank" rel="noopener">${icon('download', 18)} Download my CV</a>
+      </div>
+    </div>
+    <div class="connect-follow"><span class="eyebrow">OR FOLLOW ALONG</span><span class="connect-follow-line" aria-hidden="true"></span></div>
+    <ul class="social-links">${tiles.map(([k, name, sub, url, tone], n) => `<li><a class="social-tile ${tone}" style="--tilt:${[-1.5, 1, -.8, 1.4][n]}deg" href="${url}" target="_blank" rel="noopener"><span class="social-icon">${k === 'studio' ? `<img src="${r}assets/sprites/brand-mark.png" alt="" width="26" height="26" />` : icon(k, 24)}</span><span class="social-text"><b>${name}</b><small>${sub}</small></span><span class="social-arrow">${icon('arrow', 18)}</span></a></li>`).join('')}</ul>
+    <div class="foot-bottom"><span>© 2026 ${esc(site.legalName)}</span><a href="#main">Back to top ↑</a></div>
   </div>
 </footer>`;
 }
@@ -170,14 +186,14 @@ function tile(p, r) {
   let [k, label, tone] = cueOf(p);
   if (k === 'eye' && (p.web || p.links.some(l => linkKind(l.url) === 'web' && /visit|website/i.test(l.label)))) [k, label, tone] = ['web', 'Web', ' cue-web'];
   const fit = p.coverFit === 'contain' ? ' data-fit="contain"' : '';
-  return `<li><a class="tile" href="${r}projects/${p.slug}/"><div class="tile-art"><img src="${r}${enc(check(art(p)))}" alt=""${fit} loading="lazy" decoding="async" width="720" height="450" />${k !== 'eye' ? `<span class="tile-badge${tone}">${cueIcon(k)}${esc(label)}</span>` : ''}</div><h4>${esc(p.title)}</h4><p>${esc(p.hook)}</p></a></li>`;
+  return `<li><a class="tile${tierOf(p.slug)}" href="${r}projects/${p.slug}/"><div class="tile-art"><img src="${r}${enc(check(art(p)))}" alt=""${fit} loading="lazy" decoding="async" width="720" height="450" />${k !== 'eye' || p.spotlight ? `<span class="tile-badge${tone}">${cueIcon(k)}${esc(label)}</span>` : ''}</div>${p.year ? `<span class="tile-year">${esc(p.year)}</span>` : ''}<h4>${esc(p.title)}</h4><p>${esc(p.hook)}</p></a></li>`;
 }
 
 /* ---------- home ---------- */
 function home() {
   const r = '';
   brandSrc = 'assets/sprites/brand-mark.png';
-  const reel = hero.reel.map(x => ({ ...x, poster: `assets/media/${rel(x.src)}.poster.webp` }));
+  const reel = hero.reel.map(x => /\.mp4$/.test(x.src) ? { ...x, poster: `assets/media/${rel(x.src)}.poster.webp` } : { ...x, image: x.src, src: '', poster: x.src });
   reel.forEach(x => { check(x.src); check(x.poster); });
   const first = reel[0];
   const featured = projects.find(p => p.slug === flagship.slug);
@@ -194,28 +210,30 @@ function home() {
 
   return `${head({ r, title: site.title, description: site.description, canonical: site.url, image: `${site.url}assets/og/og.png`, jsonld })}
 <body class="home">
+<canvas class="ascii-bg" aria-hidden="true"></canvas>
 ${header(r, true)}
 <main id="main">
 
 <!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
-  <div class="sky" aria-hidden="true"><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i></div>
+  <div class="sky hero-bg" aria-hidden="true"><video muted playsinline preload="auto" poster="${check('assets/media/hero-bg/skate.jpg')}" data-clips="${check('assets/media/hero-bg/skate.mp4')},${check('assets/media/hero-bg/fut.mp4')},${check('assets/media/hero-bg/fish.mp4')},${check('assets/media/hero-bg/fly.mp4')}"></video></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="status"><i class="dot"></i>${esc(hero.open)}</p>
+      <div class="hero-who"><span class="hero-face" role="img" aria-label="Mick Ordaz" style="background-image:url(${check('assets/media/mick-face.webp')})"></span><div><b>${esc(hero.name)}</b><span>${esc(hero.role)}</span></div></div>
       <h1 id="hero-title">${esc(hero.lineOne)}<span class="pink">${esc(hero.lineTwo)}</span></h1>
       <p class="lead">${esc(hero.lead)}</p>
       <div class="hero-actions">
         <a class="button button-green" href="#work">See my work ${icon('down', 19)}</a>
         <a class="button button-dark" href="${site.cv}" target="_blank" rel="noopener">${icon('download', 19)} Download CV</a>
       </div>
-      <p class="hero-award">${icon('trophy', 18)} ${esc(hero.award)}</p>
+      <ul class="hero-awards">${hero.awards.map(([ic, t, x]) => `<li>${icon(ic, 20)}<span><b>${esc(t)}</b>${esc(x)}</span></li>`).join('')}</ul>
     </div>
     <div class="hero-stage">
-      <div class="deck" data-reel='${esc(JSON.stringify(reel.map(x => ({ src: x.src, poster: x.poster, title: x.title, note: x.note }))))}'>
-        <div class="deck-top"><span>REEL_01</span><span class="deck-tag">NOW PLAYING</span></div>
+      <div class="deck" data-reel='${esc(JSON.stringify(reel.map(x => ({ src: x.src, poster: x.poster, image: x.image, title: x.title, note: x.note, href: (projects.find(p => p.title.startsWith(x.title)) || {}).slug }))))}'>
+        <div class="deck-top"><a class="deck-go" href="projects/${(projects.find(p => p.title.startsWith(first.title)) || {}).slug}/">${icon('eye', 16)}<span>Check this game</span></a><span class="deck-tag">NOW PLAYING</span></div>
         <div class="deck-screen">
           <video src="${enc(first.src)}" poster="${enc(first.poster)}" muted loop playsinline preload="metadata" autoplay></video>
+          <img class="deck-shot" alt="" hidden />
           <div class="deck-cap"><b>${esc(first.title)}</b><span>${esc(first.note)}</span></div>
         </div>
         <div class="deck-bottom">
@@ -265,32 +283,7 @@ ${header(r, true)}
 <section class="section wrap collection" id="work" aria-labelledby="work-title">
   ${sectionLabel('02', 'GAMES', 'MADE, SHIPPED, PLAYED')}
   <div class="collection-heading"><h2 id="work-title">Games I’ve<br /><em>built.</em></h2><p>Solo projects, team projects and weird experiments. Click a card to see how it was made.</p></div>
-  <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Games" tabindex="0">
-    <div class="carousel-stage">
-      <div class="carousel-glow" aria-hidden="true"></div>
-      ${games.map((p, i) => { const [k, label, tone] = cueOf(p); return `<a class="carousel-card acrylic" href="projects/${p.slug}/" data-i="${i}" aria-label="${esc(p.title)}" draggable="false">
-        <div class="case-top"><span>MO / ${String(projects.indexOf(p) + 1).padStart(2, '0')}${p.year ? ` · ${esc(p.year)}` : ''}</span>${icon('disc', 18)}</div>
-        <div class="carousel-art"><img src="${enc(check(art(p)))}" alt=""${p.coverFit === 'contain' ? ' data-fit="contain"' : ''} loading="${i < 2 ? 'eager' : 'lazy'}" width="720" height="450" draggable="false" /></div>
-        <div class="case-bottom"><span>${esc(p.title.toUpperCase())}</span><span class="cue${tone}">${cueIcon(k)}${esc(label)}</span></div>
-      </a>`; }).join('\n      ')}
-    </div>
-    <div class="carousel-controls">
-      <button type="button" class="carousel-arrow" data-dir="-1" aria-label="Previous game">${icon('left', 20)}</button>
-      <div class="carousel-pagination"><span class="carousel-position" aria-hidden="true">01 / ${String(games.length).padStart(2, '0')}</span><div class="carousel-dots">${games.map((p, i) => `<button type="button" data-go="${i}" aria-label="Go to ${esc(p.title)}"${i === 0 ? ' class="is-active" aria-current="true"' : ''}></button>`).join('')}</div></div>
-      <button type="button" class="carousel-arrow" data-dir="1" aria-label="Next game">${icon('right', 20)}</button>
-    </div>
-    ${games.map((p, i) => `<div class="carousel-info" data-info="${i}"${i ? ' hidden' : ''} aria-live="polite">
-      <span class="eyebrow">${esc(p.role)}${p.year ? ` · ${esc(p.year)}` : ''}</span>
-      <h3>${esc(p.title)}</h3>
-      <p>${esc(p.hook)}</p>
-      <div class="info-actions"><a class="button button-dark" href="projects/${p.slug}/">See the project ${icon('arrow', 18)}</a>${platforms(p)}</div>
-    </div>`).join('\n    ')}
-  </div>
-
-  <div class="shelves">${shelves.map(sh => { const list = sh.slugs.map(sl => projects.find(p => p.slug === sl)); return `
-    <div class="shelf" id="${sh.id}"><div class="shelf-heading"><h3>${esc(sh.title)}</h3><span>${list.length} projects</span></div>
-      <ul class="tile-grid">${list.map(p => tile(p, r)).join('')}</ul></div>`; }).join('')}
-  </div>
+${gamesBlock(r, games)}
 </section>
 
 <!-- SKILLS -->
@@ -328,7 +321,7 @@ ${header(r, true)}
 <section class="section wrap about" id="about" aria-labelledby="about-title">
   ${sectionLabel('05', 'ABOUT', 'THE PERSON BEHIND THE PIXELS')}
   <div class="about-grid">
-    <figure class="polaroid"><img src="${check('assets/media/mick-portrait.webp')}" alt="Portrait of Mick Ordaz" loading="lazy" width="584" height="754" /><figcaption>Mick</figcaption></figure>
+    <figure class="polaroid"><img src="${check('assets/media/mick-sword.webp')}" alt="Mick Ordaz holding a giant sword at a convention" loading="lazy" width="480" height="480" /><figcaption>Mick</figcaption></figure>
     <div class="about-copy">
       <h2 id="about-title">${esc(about.title[0])}<br /><em>${esc(about.title[1])}</em></h2>
       ${about.paragraphs.map(t => `<p class="copy">${esc(t)}</p>`).join('')}
@@ -345,17 +338,50 @@ ${footer(r)}
 }
 
 /* ---------- project pages ---------- */
+
+function gamesBlock(r, games, skip) {
+  games = games.filter(p => p.slug !== skip);
+  return `  <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Games" tabindex="0">
+    <div class="carousel-stage">
+      <div class="carousel-glow" aria-hidden="true"></div>
+      ${games.map((p, i) => { const [k, label, tone] = cueOf(p); return `<a class="carousel-card acrylic" href="${r}projects/${p.slug}/" data-i="${i}" aria-label="${esc(p.title)}" draggable="false">
+        <div class="case-top"><span>MO / ${String(projects.indexOf(p) + 1).padStart(2, '0')}${p.year ? ` · ${esc(p.year)}` : ''}</span>${icon('disc', 18)}</div>
+        <div class="carousel-art"><img src="${r}${enc(check(art(p)))}" alt=""${p.coverFit === 'contain' ? ' data-fit="contain"' : ''} loading="${i < 2 ? 'eager' : 'lazy'}" width="720" height="450" draggable="false" /></div>
+        <div class="case-bottom"><span>${esc(p.title.toUpperCase())}</span><span class="cue${tone}">${cueIcon(k)}${esc(label)}</span></div>
+      </a>`; }).join('\n      ')}
+    </div>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-arrow" data-dir="-1" aria-label="Previous game">${icon('left', 20)}</button>
+      <div class="carousel-pagination"><span class="carousel-position" aria-hidden="true">01 / ${String(games.length).padStart(2, '0')}</span><div class="carousel-dots">${games.map((p, i) => `<button type="button" data-go="${i}" aria-label="Go to ${esc(p.title)}"${i === 0 ? ' class="is-active" aria-current="true"' : ''}></button>`).join('')}</div></div>
+      <button type="button" class="carousel-arrow" data-dir="1" aria-label="Next game">${icon('right', 20)}</button>
+    </div>
+    ${games.map((p, i) => `<div class="carousel-info" data-info="${i}"${i ? ' hidden' : ''} aria-live="polite">
+      <span class="eyebrow">${esc(p.role)}${p.year ? ` · ${esc(p.year)}` : ''}</span>
+      <h3>${esc(p.title)}</h3>
+      <p>${esc(p.hook)}</p>
+      <div class="info-actions"><a class="button button-dark" href="${r}projects/${p.slug}/">See the project ${icon('arrow', 18)}</a>${platforms(p)}</div>
+    </div>`).join('\n    ')}
+  </div>
+
+  <div class="shelves">${shelves.map(sh => { const list = sh.slugs.filter(sl => sl !== skip).map(sl => projects.find(p => p.slug === sl)); return `
+    <div class="shelf" id="${sh.id}"><div class="shelf-heading"><h3>${esc(sh.title)}</h3><span>${list.length} projects</span></div>
+      <ul class="tile-grid">${list.map(p => tile(p, r)).join('')}</ul></div>`; }).join('')}
+  </div>`;
+}
+
 function projectPage(p, i) {
   const r = '../../';
   brandSrc = `${r}assets/sprites/brand-mark.png`;
   const items = p.media.map(derive);
-  const lead = items.find(m => m.type === 'video') ?? items[0];
+  // heroCover: show the cover art at the top of the project page instead of the first clip/screenshot.
+  const lead = p.heroCover ? derive({ type: 'image', src: p.cover.replace('.thumb.webp', '.webp'), thumb: p.cover }) : (items.find(m => m.type === 'video') ?? items[0]);
   const prev = projects[(i - 1 + projects.length) % projects.length];
   const next = projects[(i + 1) % projects.length];
   const [label, tone] = p.status ?? [];
   const url = `${site.url}projects/${p.slug}/`;
   const desc = `${p.hook} ${p.summary[0]}`.slice(0, 300);
-  const image = `${site.url}${coverOf(p).img}`;
+  // Share previews need JPG/PNG (LinkedIn ignores WebP): scripts/make-og.py writes assets/og/<slug>.jpg
+  const image = `${site.url}${fs.existsSync(path.join(ROOT, `assets/og/${p.slug}.jpg`)) ? `assets/og/${p.slug}.jpg` : 'assets/og/og.png'}`;
   items.forEach(m => { if (m.type === 'video') { check(m.src); check(m.poster); } else { check(m.full); check(m.thumb); } });
   const jsonld = [{
     '@context': 'https://schema.org', '@type': p.kind === 'game' ? 'VideoGame' : 'CreativeWork', name: p.title, description: p.summary[0], url, image,
@@ -369,6 +395,7 @@ function projectPage(p, i) {
     : `<img src="${r}${enc(lead.full)}" alt="${esc(lead.caption || `${p.title} screenshot`)}" width="1600" height="900" />`;
   return `${head({ r, title: `${p.title} — ${site.name}`, description: desc, canonical: url, image, jsonld })}
 <body class="project">
+<canvas class="ascii-bg" aria-hidden="true"></canvas>
 ${header(r, false)}
 <main id="main">
 <div class="wrap">
@@ -404,10 +431,12 @@ ${header(r, false)}
       ? `<li><button type="button" class="shot" data-type="video" data-src="${r}${enc(m.src)}" data-poster="${r}${enc(m.poster)}" aria-label="Open clip ${k + 1}"><img src="${r}${enc(m.poster)}" alt="" loading="lazy" width="720" height="450" /><video muted loop playsinline preload="none" data-src="${r}${enc(m.src)}" aria-hidden="true"></video><span class="shot-play">${icon('play', 16)}</span></button></li>`
       : `<li><button type="button" class="shot${m.portrait ? ' is-portrait' : ''}" data-type="image" data-src="${r}${enc(m.full)}" data-caption="${esc(m.caption ?? '')}" aria-label="Enlarge screenshot ${k + 1}"><img src="${r}${enc(m.thumb)}" alt="${esc(m.caption ?? '')}" loading="lazy" width="720" height="450" /></button></li>`).join('')}</ul></section>` : ''}
 
-  <nav class="more" aria-label="More projects">
-    <a href="${r}projects/${prev.slug}/"><span>${icon('left', 16)} Previous</span><b>${esc(prev.title)}</b></a>
-    <a href="${r}projects/${next.slug}/"><span>Next ${icon('right', 16)}</span><b>${esc(next.title)}</b></a>
-  </nav>
+</div>
+<section class="section wrap collection more-work" aria-labelledby="more-title">
+  <div class="collection-heading"><h2 id="more-title">Keep<br /><em>exploring.</em></h2><p>More games and projects I’ve built. Drag the carousel or pick one from the grid.</p></div>
+${gamesBlock(r, carousel.map(sl => projects.find(x => x.slug === sl)), p.slug)}
+</section>
+<div class="wrap">
 </div>
 </main>
 ${footer(r)}

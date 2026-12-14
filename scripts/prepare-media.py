@@ -80,6 +80,7 @@ GAMES = {
     'bird-slasher': ('BirdSlasher', ['cover-burger-thief.webp', '01-snake-combo.png', '02_boss.png', '03-frost-heron.png', '04-spring-rush.png', '06-stormcaller-details.png', '07-main-menu.png']),
     'release-the-slimes': ('ReleaseTheSlimes', ['feature_graphic_1024x500.png'] + [f'shot_{i:02d}.webp' for i in range(1, 8)]),
     'downbound': ('Downbound', ['cover.webp'] + [f'shot_{i:02d}.webp' for i in range(1, 9)]),
+    'sprinter-slayer': ('SprinterSlayer', ['sprinter_slayer_cover.png']),
 }
 copied = 0
 for slug, (folder, files) in GAMES.items():

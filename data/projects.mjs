@@ -20,7 +20,7 @@ export default [
       "Behavior Trees",
       "Inverse Kinematics"
     ],
-    "hook": "Isometric action roguelite. Six years solo, then a full team. Grand Prize winner.",
+    "hook": "Third-person action roguelite. Six years solo, then a full team. Grand Prize winner.",
     "summary": [
       "An action-adventure roguelite dungeon crawler with RPG elements. Help \"the Child\" fight through The Womb, a colossal Babelian megastructure built to reach the heavens, to bring his mother back from the dead. Wield Mechanical Arms with unique abilities, mix Masks, Magic, Mementos, and Relics into your own build, and use the environment itself to overcome every challenge. Solo-developed over six years, then co-led with a full production team. Grand Prize winner at the Supernova Devs Challenge 2025 and showcased at Gamescom."
     ],
@@ -92,10 +92,6 @@ export default [
         "src": "images/NPC_02.mp4"
       },
       {
-        "type": "video",
-        "src": "images/LAGS2026_Inventory_04.mp4"
-      },
-      {
         "type": "image",
         "src": "images/HeavenScreenshot_2026-06-02_04-04-21.png"
       },
@@ -125,6 +121,7 @@ export default [
   },
   {
     "slug": "web-plaza",
+    "spotlight": true,
     "title": "Web Plaza",
     "kind": "game",
     "year": "2026",
@@ -180,6 +177,22 @@ export default [
     "cover": "assets/media/new/web-plaza/cover.thumb.webp",
     "coverFit": "contain",
     "media": [
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/skate.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/fut.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/fish.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/fly.mp4"
+      },
       {
         "type": "image",
         "src": "assets/media/new/web-plaza/shot_01.webp",
@@ -429,18 +442,13 @@ export default [
       },
       {
         "type": "image",
-        "src": "assets/media/new/release-the-slimes/shot_05.webp",
-        "thumb": "assets/media/new/release-the-slimes/shot_05.thumb.webp"
+        "src": "assets/media/new/release-the-slimes/shot_08.webp",
+        "thumb": "assets/media/new/release-the-slimes/shot_08.thumb.webp"
       },
       {
         "type": "image",
-        "src": "assets/media/new/release-the-slimes/shot_06.webp",
-        "thumb": "assets/media/new/release-the-slimes/shot_06.thumb.webp"
-      },
-      {
-        "type": "image",
-        "src": "assets/media/new/release-the-slimes/shot_07.webp",
-        "thumb": "assets/media/new/release-the-slimes/shot_07.thumb.webp"
+        "src": "assets/media/new/release-the-slimes/shot_09.webp",
+        "thumb": "assets/media/new/release-the-slimes/shot_09.thumb.webp"
       }
     ],
     "trailers": []
@@ -494,12 +502,17 @@ export default [
     ],
     "links": [
       {
+        "label": "Play it in your browser",
+        "url": "https://criticalslash.com/play/downbound",
+        "primary": true
+      },
+      {
         "label": "Game page on Critical Slash",
         "url": "https://criticalslash.com/game/downbound"
       }
     ],
     "cover": "assets/media/new/downbound/cover.thumb.webp",
-    "coverFit": "contain",
+    "heroCover": true,
     "media": [
       {
         "type": "image",
@@ -719,6 +732,7 @@ export default [
   },
   {
     "slug": "mecha-ko",
+    "year": "2021–2022",
     "title": "Mecha K.O.",
     "kind": "game",
     "status": null,
@@ -788,6 +802,7 @@ export default [
   },
   {
     "slug": "cyberdogz",
+    "year": "2022–2023",
     "title": "Cyberdogz 3D Space Battle",
     "kind": "game",
     "status": null,
@@ -860,6 +875,7 @@ export default [
   },
   {
     "slug": "vivarium-engine",
+    "year": "2020–2021",
     "title": "Vivarium Engine",
     "kind": "tool",
     "status": [
@@ -946,6 +962,7 @@ export default [
   },
   {
     "slug": "docs-slayer",
+    "year": "2025",
     "title": "Docs Slayer",
     "kind": "tool",
     "status": [
@@ -1028,6 +1045,7 @@ export default [
   },
   {
     "slug": "biogame",
+    "year": "2025",
     "title": "Biogame AI",
     "kind": "software",
     "status": [
@@ -1122,6 +1140,7 @@ export default [
   {
     "web": true,
     "slug": "doppelbio",
+    "year": "2025",
     "title": "Doppelbio",
     "kind": "software",
     "status": null,
@@ -1209,6 +1228,7 @@ export default [
   },
   {
     "slug": "minicule",
+    "year": "2025",
     "title": "Minicule",
     "kind": "software",
     "status": [
@@ -1271,6 +1291,7 @@ export default [
   },
   {
     "slug": "exact-agent",
+    "year": "2025",
     "title": "Exact Agent",
     "kind": "software",
     "status": [
@@ -1344,6 +1365,7 @@ export default [
   },
   {
     "slug": "mental-chat-ai",
+    "year": "2023",
     "title": "Mental Chat AI",
     "kind": "software",
     "status": [
@@ -1402,6 +1424,7 @@ export default [
   },
   {
     "slug": "propermax",
+    "year": "2026",
     "title": "Propermax",
     "kind": "software",
     "status": [
@@ -1474,6 +1497,7 @@ export default [
   },
   {
     "slug": "bowhead-health",
+    "year": "2025",
     "title": "Bowhead Health",
     "kind": "software",
     "status": [
@@ -1629,6 +1653,49 @@ export default [
     "trailers": []
   },
   {
+    "slug": "sprinter-slayer",
+    "title": "Sprinter Slayer",
+    "kind": "prototype",
+    "year": "2020",
+    "status": [
+      "Prototype",
+      "orange"
+    ],
+    "role": "Solo Developer",
+    "stack": [
+      "Unreal Engine"
+    ],
+    "hook": "Cowboy eggs riding velociraptors, racing for a bone.",
+    "summary": [
+      "Cowboy eggs riding velociraptors, chasing a bone. Yes, really. A wonderfully odd racing experiment made in Unreal Engine."
+    ],
+    "features": [
+      [
+        "Grab the bone",
+        "Grab the bone and race to the finish."
+      ],
+      [
+        "Competitive chaos",
+        "Cowboy eggs. Velociraptors. Competitive chaos."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Play on itch.io",
+        "url": "https://critical-slash.itch.io/sprinter-slayer"
+      }
+    ],
+    "cover": "assets/media/new/sprinter-slayer/sprinter_slayer_cover.thumb.webp",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/media/new/sprinter-slayer/sprinter_slayer_cover.webp",
+        "thumb": "assets/media/new/sprinter-slayer/sprinter_slayer_cover.thumb.webp"
+      }
+    ],
+    "trailers": []
+  },
+  {
     "slug": "skate-slash",
     "title": "Skate & Slash",
     "kind": "prototype",
@@ -1764,6 +1831,7 @@ export default [
   },
   {
     "slug": "solbag",
+    "year": "2024",
     "title": "SOLBAG",
     "kind": "software",
     "status": ["Launched", "green"],

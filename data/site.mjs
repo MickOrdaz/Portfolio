@@ -8,25 +8,32 @@ export const site = {
   github: 'https://github.com/mickordaz',
   instagram: 'https://www.instagram.com/critical.slash/',
   studio: 'https://criticalslash.com/',
-  cv: 'docs/Juan_Miguel_Cerda_Ordaz_CV_2026_Game_Engineer.pdf',
+  cv: 'docs/Miguel_Ordaz_CV_2026_GameEngineer.pdf',
   title: 'Mick Ordaz — Game Development Engineer & Technical Lead',
   description: 'Portfolio of Mick Ordaz (Juan Miguel Cerda Ordaz): game development engineer, technical lead and software engineer. Creator of Heaven Crawler, Grand Prize winner of the Supernova Devs Challenge 2025.',
 };
 
 export const hero = {
-  open: 'Open to work · Game & software engineering',
-  lineOne: 'I build the systems',
+  open: 'Open to work · Game development & software engineering',
+  name: 'Juan Miguel “Mick” Ordaz',
+  role: 'Game Development Engineer & Designer',
+  photo: 'images/Mick/mick_04.png',
+  lineOne: 'I engineer and design the systems',
   lineTwo: 'that make games feel alive.',
-  lead: 'Game development engineer and technical lead. Gameplay, enemy AI, procedural animation and the tools around them.',
-  award: 'Grand Prize · Supernova Devs Challenge 2025',
-  // Looping reel shown in the hero deck.
+  lead: 'Seven years making games, solo and with teams. Heaven Crawler, the roguelite I lead programming on, won Mexico’s national Supernova Devs Challenge 2025 over roughly 300 games. This year I shipped Release the Slimes, Bird Slasher and Downbound, and built Web Plaza’s online multiplayer.',
+  awards: [['trophy', 'Grand Prize', 'Supernova Devs Challenge 2025'], ['cpu', 'Featured developer', 'NVIDIA GTC 2021']],
+  // Looping reel shown in the hero deck: videos play, images hold for a few seconds.
   reel: [
     { src: 'images/LAGS2026_Intro_02.mp4', title: 'Heaven Crawler', note: 'The opening, in engine' },
-    { src: 'images/LAGS2026_GorillaCrawlers_01.mp4', title: 'Heaven Crawler', note: 'Enemy AI on behavior trees' },
+    { src: 'assets/media/new/web-plaza/cover.webp', title: 'Web Plaza', note: 'Online multiplayer on sky islands' },
+    { src: 'assets/media/new/web-plaza/clips/skate.mp4', title: 'Web Plaza', note: 'Skating across the sky islands' },
+    { src: 'assets/media/new/release-the-slimes/shot_08.webp', title: 'Release the Slimes', note: 'Released on Google Play and the web' },
+    { src: 'assets/media/new/bird-slasher/cover-burger-thief.webp', title: 'Bird Slasher', note: 'Swipe combos across a whole flock' },
     { src: 'images/BossCinematic_04.mp4', title: 'Heaven Crawler', note: 'Boss cinematics on state machines' },
-    { src: 'images/IK_hc.mp4', title: 'Heaven Crawler', note: 'Procedural IK, no canned clips' },
-    { src: 'images/RamenAbyss/ramen_06.mp4', title: 'Ramen Abyss', note: 'Wobbly procedural animation' },
+    { src: 'assets/media/new/downbound/shot_01.webp', title: 'Downbound', note: 'A dig-down roguelite in Godot' },
+    { src: 'images/LAGS2026_GorillaCrawlers_01.mp4', title: 'Heaven Crawler', note: 'Enemy AI on behavior trees' },
     { src: 'images/Chrimp/chricken_09.mp4', title: 'Chrimp Desktop Pet', note: 'Pets that live on your desktop' },
+    { src: 'images/RamenAbyss/ramen_06.mp4', title: 'Ramen Abyss', note: 'Wobbly procedural animation' },
   ],
   // The pixel avatar's speech balloon cycles through these when clicked.
   says: [
@@ -44,7 +51,7 @@ export const flagship = {
   eyebrow: 'Action roguelite · Steam',
   title: ['Heaven', 'Crawler.'],
   award: 'Grand Prize · Supernova Devs Challenge 2025',
-  text: 'An isometric action roguelite in a tower built to reach the heavens. I built it alone for six years; today I lead its programming and co-direct it with the team at Carbon Machina Studio. It won Mexico’s national Supernova Devs Challenge, chosen over roughly 300 games.',
+  text: 'A third-person action roguelite in a tower built to reach the heavens. I built it alone for six years; today I lead its programming and co-direct it with the team at Carbon Machina Studio. It won Mexico’s national Supernova Devs Challenge, chosen over roughly 300 games.',
   built: ['Enemy AI & bosses', 'Procedural animation', 'Combat & gamefeel', 'FMOD audio', 'Procedural generation'],
   // Photo strip under the spotlight.
   photos: [
@@ -59,18 +66,18 @@ export const carousel = ['web-plaza', 'bird-slasher', 'release-the-slimes', 'dow
 
 // "What I can do": each card links to the project that shows it.
 export const can = [
-  { title: 'Gameplay', text: 'Core loops, controls, combat and the systems that hold a run together.', slugs: 'games', media: 'images/LAGS2026_GorillaCrawlers_01.mp4' },
+  { title: 'Gameplay', text: 'Core loops, controls, combat and the systems that hold a run together.', slugs: 'games', media: 'assets/media/new/web-plaza/clips/skate.mp4' },
   { title: 'Gamefeel', text: 'Hit-stop, screenshake, juice. The part that makes a hit land.', slugs: 'games', media: 'images/MechaKO/mechako_03.mp4' },
-  { title: 'Enemy AI', text: 'Behavior trees, state machines and multi-phase bosses that react.', slugs: 'games', media: 'images/BossCinematic_04.mp4' },
-  { title: 'Game design', text: 'Mechanics, progression and the first-minute hook, from first idea to store page.', slugs: 'games', media: 'assets/media/new/release-the-slimes/shot_01.thumb.webp' },
+  { title: 'Enemy AI', text: 'Behavior trees, state machines and multi-phase bosses that react.', slugs: 'games', media: 'images/RamenAbyss/ramen_11.mp4' },
+  { title: 'Game design', text: 'Mechanics, progression and the first-minute hook, from first idea to store page.', slugs: 'games', media: 'assets/media/new/web-plaza/shot_05.thumb.webp' },
   { title: 'Procedural animation', text: 'Full-body IK and physics-driven limbs instead of canned clips.', slugs: ['heaven-crawler', 'ramen-abyss'], media: 'images/IK_hc.mp4' },
   { title: 'Simulations', text: 'Cell and cancer-progression biosimulations and live biomedical data models.', slugs: ['doppelbio', 'biogame', 'minicule'], media: 'images/Doppelbio/doppel_04.png' },
-  { title: 'Online multiplayer', text: 'Online games with synced players, plus local co-op. Web Plaza and Cyberdogz play online.', slugs: ['web-plaza', 'cyberdogz', 'ramen-abyss'], media: 'images/RamenAbyss/ramen_11.mp4' },
+  { title: 'Online multiplayer', text: 'Online games with synced players, plus local co-op. Web Plaza and Cyberdogz play online.', slugs: ['web-plaza', 'cyberdogz', 'ramen-abyss'], media: 'assets/media/new/web-plaza/clips/fut.mp4' },
   { title: 'Audio with FMOD', text: 'Sound wired into gameplay with FMOD in a production game.', slugs: ['heaven-crawler'], media: 'images/HeavenScreenshot_2026-06-02_20-24-06.png' },
   { title: 'Full-stack & backend', text: 'Databases, APIs, backends and front-end websites, shipped and live.', slugs: ['biogame', 'docs-slayer', 'propermax', 'minicule'], media: 'images/Propermax/proper_01.png' },
 ]
 export const tech = {
-  engines: ['Unity', 'Godot', 'Unreal Engine', 'Three.js', 'FMOD', 'Custom C++ / OpenGL'],
+  engines: ['Unity', 'Godot', 'Unreal Engine', 'Three.js', 'FMOD', 'Custom engines (DirectX / OpenGL)'],
   languages: ['C#', 'C++', 'GDScript', 'Python', 'TypeScript', 'GLSL / HLSL'],
   also: ['React', 'Node.js', 'FastAPI', 'Firebase', 'Photon', 'LangGraph', 'Claude API', 'Docker'],
 };
@@ -78,10 +85,10 @@ export const tech = {
 // Groups of compact tiles under the carousel.
 export const shelves = [
   { id: 'games', title: 'Games', slugs: ['heaven-crawler', 'web-plaza', 'bird-slasher', 'release-the-slimes', 'downbound', 'chrimp', 'ramen-abyss', 'mecha-ko', 'cyberdogz'] },
-  { id: 'jams', title: 'Game jams & quick prototypes', slugs: ['american-trail', 'skate-slash', 'slug-slayer'] },
+  { id: 'jams', title: 'Game jams & quick prototypes', slugs: ['american-trail', 'skate-slash', 'sprinter-slayer', 'slug-slayer'] },
   { id: 'tools', title: 'Engines & dev tools', slugs: ['vivarium-engine', 'docs-slayer'] },
-  { id: 'ai', title: 'AI & research platforms', slugs: ['biogame', 'doppelbio', 'minicule', 'exact-agent'] },
-  { id: 'apps', title: 'Apps, web & Web3', slugs: ['solbag', 'mental-chat-ai', 'propermax', 'bowhead-health'] },
+  { id: 'ai', title: 'AI & research platforms', slugs: ['doppelbio', 'exact-agent', 'biogame', 'minicule'] },
+  { id: 'apps', title: 'Apps, web & Web3', slugs: ['propermax', 'solbag', 'mental-chat-ai', 'bowhead-health'] },
 ]
 
 export const recognition = [
@@ -175,5 +182,5 @@ export const studio = {
 
 export const contact = {
   title: ['Let’s build', 'something great.'],
-  text: 'I’m open to game development roles, software engineering roles and interesting projects. The fastest way to reach me is email.',
+  text: 'I’m open to game development roles, software engineering roles and interesting projects. The fastest way to reach me is LinkedIn.',
 };

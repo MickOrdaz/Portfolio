@@ -145,6 +145,88 @@
     render(0); select(0);
   }
 
+  /* ---------- hero background clips: play one after another, loop the playlist ---------- */
+  const hv = $('.hero-bg video');
+  if (hv) {
+    const list = hv.dataset.clips.split(',');
+    let n = 0;
+    const play = () => { hv.src = list[n]; hv.play().catch(() => {}); };
+    hv.addEventListener('ended', () => { n = (n + 1) % list.length; play(); });
+    if (!reduce) play();
+    document.addEventListener('visibilitychange', () => { if (!reduce) document.hidden ? hv.pause() : hv.play().catch(() => {}); });
+  }
+
+  /* ---------- ASCII blob background ----------
+     A coarse character grid; each cell's density comes from a few drifting metaballs.
+     ~15 fps, paused when the tab is hidden, a single still frame with reduced motion. */
+  const bg = $('.ascii-bg');
+  if (bg) {
+    const ctx = bg.getContext('2d');
+    const RAMP = ' .,:;-=+*x#%@';
+    const blobs = [
+      { c: '#9aa0a8', x: .18, y: .25, r: .30, sx: .07, sy: .05, p: 0 },
+      { c: '#9aa0a8', x: .80, y: .30, r: .34, sx: .05, sy: .08, p: 2 },
+      { c: '#9aa0a8', x: .60, y: .80, r: .28, sx: .06, sy: .04, p: 4 },
+    ];
+    const mouse = { x: -1, y: -1, tx: -1, ty: -1, on: false };
+    addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; mouse.tx = e.clientX / innerWidth; mouse.ty = e.clientY / innerHeight; if (!mouse.on) { mouse.x = mouse.tx; mouse.y = mouse.ty; } mouse.on = true; }, { passive: true });
+    document.addEventListener('mouseleave', () => { mouse.on = false; });
+    let cw = 0, ch = 0, cols = 0, rows = 0, cell = 16, last = 0;
+    const size = () => {
+      const dpr = Math.min(devicePixelRatio || 1, 1.5);
+      cell = innerWidth < 700 ? 15 : 19;
+      cw = innerWidth; ch = innerHeight;
+      bg.width = Math.round(cw * dpr); bg.height = Math.round(ch * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.font = `${cell - 2}px ui-monospace, Consolas, monospace`;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      cols = Math.ceil(cw / cell); rows = Math.ceil(ch / (cell * 1.25));
+    };
+    const draw = t => {
+      ctx.clearRect(0, 0, cw, ch);
+      const s = t / 1000, rh = cell * 1.25, aspect = cw / ch;
+      const pos = blobs.map(b => [b.x + Math.sin(s * b.sx + b.p) * .14, b.y + Math.cos(s * b.sy + b.p * 1.3) * .12, b.r * b.r]);
+      if (mouse.on) { mouse.x += (mouse.tx - mouse.x) * .18; mouse.y += (mouse.ty - mouse.y) * .18; pos.push([mouse.x, mouse.y, .018]); }
+      const buckets = blobs.map(() => []);
+      for (let j = 0; j < rows; j++) {
+        const v = (j + .5) / rows;
+        for (let i = 0; i < cols; i++) {
+          const u = (i + .5) / cols;
+          let sum = 0, best = 0, bi = 0;
+          for (let k = 0; k < pos.length; k++) {
+            const dx = (u - pos[k][0]) * aspect, dy = v - pos[k][1];
+            const f = pos[k][2] / (dx * dx + dy * dy + .002);
+            sum += f; if (f > best) { best = f; bi = k % blobs.length; }
+          }
+          const wob = Math.sin(i * .9 + s * 1.7) * Math.cos(j * 1.3 - s * 1.1) * .08;
+          const d = Math.min(1, Math.max(0, (sum + wob - .55) / 2.2));
+          if (d <= 0) continue;
+          buckets[bi].push(i, j, RAMP[1 + Math.floor(d * (RAMP.length - 2))]);
+        }
+      }
+      ctx.globalAlpha = .2;
+      buckets.forEach((list, k) => {
+        ctx.fillStyle = blobs[k].c;
+        for (let n = 0; n < list.length; n += 3) ctx.fillText(list[n + 2], (list[n] + .5) * cell, (list[n + 1] + .5) * rh);
+      });
+    };
+    const loop = t => { if (!document.hidden && t - last > 32) { last = t; draw(t); } requestAnimationFrame(loop); };
+    size(); draw(performance.now());
+    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { size(); draw(performance.now()); }, 150); });
+    if (!reduce) requestAnimationFrame(loop);
+  }
+
+  /* ---------- copy email ---------- */
+  $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const text = b.dataset.copy, label = $('.copy-label', b);
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; }
+    catch { const f = document.createElement('textarea'); f.value = text; f.style.position = 'fixed'; f.style.opacity = '0'; document.body.append(f); f.select(); try { ok = document.execCommand('copy'); } catch {} f.remove(); }
+    if (!ok) return;
+    b.classList.add('is-copied'); label.textContent = 'Copied!';
+    setTimeout(() => { b.classList.remove('is-copied'); label.textContent = ''; }, 2000);
+  }));
+
   /* ---------- hero reel ---------- */
   const deck = $('.deck');
   if (deck) {
@@ -154,17 +236,20 @@
     const show = n => {
       i = (n + clips.length) % clips.length;
       const c = clips[i];
-      video.poster = c.poster; video.src = c.src;
+      const shot = $('.deck-shot', deck);
+      if (c.image) { video.pause(); video.removeAttribute('src'); video.hidden = true; shot.src = c.image; shot.hidden = false; }
+      else { shot.hidden = true; video.hidden = false; video.poster = c.poster; video.src = c.src; }
       cap.innerHTML = '';
       const b = document.createElement('b'); b.textContent = c.title;
       const s = document.createElement('span'); s.textContent = c.note;
       cap.append(b, s);
+      const go = $('.deck-go', deck); if (go && c.href) { go.href = `projects/${c.href}/`; go.setAttribute('aria-label', `Check ${c.title}`); }
       count.textContent = `${String(i + 1).padStart(2, '0')} / ${String(clips.length).padStart(2, '0')}`;
-      if (!reduce) { const p = video.play(); if (p) p.catch(() => {}); }
+      if (!reduce && !c.image) { const p = video.play(); if (p) p.catch(() => {}); }
     };
     const restart = () => {
       clearInterval(timer);
-      if (!reduce) timer = setInterval(() => { if (!document.hidden && !deck.matches(':hover')) show(i + 1); }, 8000);
+      if (!reduce) timer = setInterval(() => { if (!document.hidden && !deck.matches(':hover')) show(i + 1); }, 6000);
     };
     $('[data-reel-prev]', deck).addEventListener('click', () => { show(i - 1); restart(); });
     $('[data-reel-next]', deck).addEventListener('click', () => { show(i + 1); restart(); });
