@@ -122,11 +122,12 @@ export default [
   {
     "slug": "web-plaza",
     "spotlight": true,
+    "playLabel": "Try Pre-Alpha",
     "title": "Web Plaza",
     "kind": "game",
     "year": "2026",
     "status": [
-      "In development",
+      "In development · pre-alpha demo",
       "pink"
     ],
     "role": "Solo Developer",
@@ -140,7 +141,8 @@ export default [
     "hook": "A multiplayer playground on floating sky islands: fly, skate, fish and play football.",
     "summary": [
       "A multiplayer playground on floating sky islands: make friends, fly, skate, fish and play football in a retro pixel world. No quests and no grind, just whoever is online and a lot of sky.",
-      "The world is an archipelago of white floating islands with a giant tower at its centre. Every island holds something to do: a skatepark, a lagoon you can fish and swim in, and a stadium with drop-in matches. You build your own creature from mixable parts, colours and outfits, then chat, form a party and explore with friends."
+      "The world is an archipelago of white floating islands with a giant tower at its centre. Every island holds something to do: a skatepark, a lagoon you can fish and swim in, and a stadium with drop-in matches. You build your own creature from mixable parts, colours and outfits, then chat, form a party and explore with friends.",
+      "A pre-alpha demo is playable in the browser on PC with keyboard and mouse. It runs offline, so it is an early slice, not the final game."
     ],
     "features": [
       [
@@ -169,6 +171,12 @@ export default [
       ]
     ],
     "links": [
+      {
+        "label": "Play the pre-alpha demo (PC)",
+        "url": "https://criticalslash.com/play/web-plaza",
+        "chip": "Play pre-alpha demo",
+        "primary": true
+      },
       {
         "label": "Game page on Critical Slash",
         "url": "https://criticalslash.com/game/web-plaza"

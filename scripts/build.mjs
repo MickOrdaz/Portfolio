@@ -70,7 +70,7 @@ const KIND_LABEL = { steam: 'Steam', itch: 'itch.io', 'google-play': 'Google Pla
 /** The one cue a game card shows, in the same order the studio site uses: play in browser, Steam, Google Play, otherwise "Check it". */
 function cueOf(p) {
   const kinds = p.links.map(l => linkKind(l.url));
-  if (kinds.includes('play')) return ['play', 'Play', ''];
+  if (kinds.includes('play')) return ['play', p.playLabel ?? 'Play', ''];
   if (kinds.includes('steam')) return ['steam', 'Steam', ' cue-steam'];
   if (kinds.includes('google-play')) return ['google-play', 'Google Play', ' cue-gplay'];
   if (kinds.includes('itch')) return ['itch', 'itch.io', ' cue-itch'];
@@ -180,7 +180,7 @@ const sectionLabel = (n, left, right) => `<div class="section-label"><span>${n} 
 /* ---------- shared bits ---------- */
 const KIND = { game: 'Games', tool: 'Engines & tools', software: 'AI & software', prototype: 'Jams & prototypes' };
 const art = p => coverOf(p).img;
-const platforms = (p, r = '') => p.links.length ? `<ul class="platforms" aria-label="Where to find it">${p.links.map(l => { const k = linkKind(l.url); return `<li><a class="platform platform-${k}" href="${l.url}" target="_blank" rel="noopener" title="${esc(l.label)}">${brand(k, 18)}<span>${esc(KIND_LABEL[k])}</span></a></li>`; }).join('')}</ul>` : '';
+const platforms = (p, r = '') => p.links.length ? `<ul class="platforms" aria-label="Where to find it">${p.links.map(l => { const k = linkKind(l.url); return `<li><a class="platform platform-${k}" href="${l.url}" target="_blank" rel="noopener" title="${esc(l.label)}">${brand(k, 18)}<span>${esc(l.chip ?? KIND_LABEL[k])}</span></a></li>`; }).join('')}</ul>` : '';
 
 function tile(p, r) {
   let [k, label, tone] = cueOf(p);
@@ -459,7 +459,7 @@ ${projects.map(p => `  <url><loc>${site.url}projects/${p.slug}/</loc><lastmod>${
 </urlset>
 `);
 
-const line = p => `- [${p.title}](${site.url}projects/${p.slug}/): ${p.hook} Role: ${p.role}. Stack: ${p.stack.join(', ')}.`;
+const line = p => `- [${p.title}](${site.url}projects/${p.slug}/): ${p.hook} Role: ${p.role}. Year: ${p.year}. Status: ${p.status?.[0] ?? 'n/a'}. Stack: ${p.stack.join(', ')}.${p.links.find(l => /criticalslash\.com\/play\//.test(l.url)) ? ` Play: ${p.links.find(l => /criticalslash\.com\/play\//.test(l.url)).url}` : ''}`;
 write('llms.txt', `# ${site.legalName} (${site.name})
 
 > Game development engineer, software engineer and technical lead based in Mexico. Creator of Heaven Crawler, Grand Prize winner at the Supernova Devs Challenge 2025 ($500,000 MXN), showcased at Gamescom 2025. Builds gameplay, enemy AI, procedural animation, custom engines, and the full-stack and AI software around games. Open to game and software engineering roles.
