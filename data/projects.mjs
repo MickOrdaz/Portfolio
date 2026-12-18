@@ -141,7 +141,7 @@ export default [
     "hook": "A multiplayer playground on floating sky islands: fly, skate, fish and play football.",
     "summary": [
       "A multiplayer playground on floating sky islands: make friends, fly, skate, fish and play football in a retro pixel world. No quests and no grind, just whoever is online and a lot of sky.",
-      "The world is an archipelago of white floating islands with a giant tower at its centre. Every island holds something to do: a skatepark, a lagoon you can fish and swim in, and a stadium with drop-in matches. You build your own creature from mixable parts, colours and outfits, then chat, form a party and explore with friends.",
+      "The world is an archipelago of white floating islands with a giant tower at its centre. Inside it is a fully procedural, interconnected tower: one real structure with no teleports and no loading tricks, a maze of floors to explore, with treasure to find, enemies to fight and bosses to beat. Every island holds something to do: a skatepark, a lagoon you can fish and swim in, and a stadium with drop-in matches. You build your own creature from mixable parts, colours and outfits, then chat, form a party and explore with friends.",
       "A pre-alpha demo is playable in the browser on PC with keyboard and mouse. It runs offline, so it is an early slice, not the final game."
     ],
     "features": [
@@ -164,6 +164,10 @@ export default [
       [
         "Fish and swim",
         "Cast at the lagoon, reel in original fish species, collect them, and dive under the water."
+      ],
+      [
+        "Explore the tower",
+        "A fully procedural, interconnected tower with no teleports: one real structure, a maze of floors with treasure, enemies and bosses."
       ],
       [
         "Social first",
@@ -200,6 +204,18 @@ export default [
       {
         "type": "video",
         "src": "assets/media/new/web-plaza/clips/fly.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/entrance.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/kill.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/new/web-plaza/clips/boss.mp4"
       },
       {
         "type": "image",

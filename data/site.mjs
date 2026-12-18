@@ -27,13 +27,16 @@ export const hero = {
     { src: 'images/LAGS2026_Intro_02.mp4', title: 'Heaven Crawler', note: 'The opening, in engine' },
     { src: 'assets/media/new/web-plaza/cover.webp', title: 'Web Plaza', note: 'Online multiplayer on sky islands' },
     { src: 'assets/media/new/web-plaza/clips/skate.mp4', title: 'Web Plaza', note: 'Skating across the sky islands' },
+    { src: 'assets/media/new/web-plaza/clips/entrance.mp4', title: 'Web Plaza', note: 'Into the tower dungeon' },
     { src: 'assets/media/new/release-the-slimes/shot_08.webp', title: 'Release the Slimes', note: 'Released on Google Play and the web' },
     { src: 'assets/media/new/bird-slasher/cover-burger-thief.webp', title: 'Bird Slasher', note: 'Swipe combos across a whole flock' },
     { src: 'images/BossCinematic_04.mp4', title: 'Heaven Crawler', note: 'Boss cinematics on state machines' },
-    { src: 'assets/media/new/downbound/shot_01.webp', title: 'Downbound', note: 'A dig-down roguelite in Godot' },
+    { src: 'assets/media/new/web-plaza/clips/kill.mp4', title: 'Web Plaza', note: 'Sword fights inside the tower' },
+    { src: 'assets/media/new/downbound/cover-1152.webp', title: 'Downbound', note: 'A dig-down roguelite in Godot' },
     { src: 'images/LAGS2026_GorillaCrawlers_01.mp4', title: 'Heaven Crawler', note: 'Enemy AI on behavior trees' },
+    { src: 'assets/media/new/web-plaza/clips/boss.mp4', title: 'Web Plaza', note: 'Climbing to the boss door' },
     { src: 'images/Chrimp/chricken_09.mp4', title: 'Chrimp Desktop Pet', note: 'Pets that live on your desktop' },
-    { src: 'images/RamenAbyss/ramen_06.mp4', title: 'Ramen Abyss', note: 'Wobbly procedural animation' },
+    { src: 'images/RamenAbyss/ramen_06.mp4', title: 'Ramen Abyss', note: 'Co-op roguelike' },
   ],
   // The pixel avatar's speech balloon cycles through these when clicked.
   says: [
